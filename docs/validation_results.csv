@@ -1,0 +1,18 @@
+validation_check,status
+Unique employee IDs,PASS
+Unique project IDs,PASS
+Unique client IDs,PASS
+Unique ticket IDs,PASS
+Valid project-client relationships,PASS
+Valid allocation-employee relationships,PASS
+Valid allocation-project relationships,PASS
+Valid ticket-project relationships,PASS
+No duplicate employee-month records,PASS
+Billable hours within productive capacity,PASS
+No negative capacity gaps,PASS
+Allocated hours reconcile,PASS
+Revenue reconciles,PASS
+Labour costs reconcile,PASS
+Operating profit reconciles,PASS
+No duplicate reporting keys,PASS
+No missing reporting values,PASS

@@ -1,0 +1,13 @@
+from_country,to_country,business_unit,transferred_hours,effective_hours
+Australia,Philippines,Cloud Services,891.468,802.3212
+India,Australia,Business Process Services,1609.0277777777783,1448.1250000000005
+India,Philippines,Cloud Services,858.636,772.7724
+India,Australia,Data & Analytics,1130.133,1017.1197000000001
+India,Malaysia,Digital Transformation,2869.2,2582.2799999999997
+India,Philippines,Technology Consulting,1693.4999999999995,1524.1499999999996
+Malaysia,Australia,Business Process Services,36.80100000000002,33.12090000000002
+Malaysia,Australia,Data & Analytics,973.9469999999999,876.5523
+Philippines,Australia,Business Process Services,1330.5,1197.45
+Philippines,Malaysia,Digital Transformation,1774.8,1597.32
+Singapore,Australia,Business Process Services,1165.749,1049.1741
+Singapore,Philippines,Cloud Services,1291.3949999999998,1162.2554999999998

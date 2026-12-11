@@ -1,0 +1,251 @@
+project_id,client_id,business_unit,delivery_country,start_date,end_date,billing_rate_sgd,monthly_required_hours,sla_target_hours
+P001,C085,Cloud Services,India,2022-03-01,2023-11-01,129.18,722,8
+P002,C020,Cloud Services,Philippines,2024-04-01,2025-01-01,99.33,1629,12
+P003,C024,Cloud Services,India,2024-04-01,2025-10-01,120.27,1249,12
+P004,C019,Technology Consulting,Malaysia,2023-09-01,2024-03-01,138.19,1209,8
+P005,C047,Technology Consulting,Philippines,2022-10-01,2024-04-01,100.79,881,24
+P006,C022,Business Process Services,Malaysia,2022-06-01,2024-02-01,77.53,1997,24
+P007,C041,Digital Transformation,Singapore,2024-11-01,2026-02-01,167.3,1037,24
+P008,C078,Technology Consulting,Malaysia,2024-03-01,2025-03-01,103.78,1671,8
+P009,C047,Data & Analytics,India,2024-06-01,2026-03-01,125.91,1627,24
+P010,C048,Cloud Services,Philippines,2024-06-01,2025-01-01,123.47,1609,24
+P011,C032,Data & Analytics,India,2023-05-01,2025-02-01,102.13,543,24
+P012,C015,Digital Transformation,India,2023-01-01,2023-11-01,119.35,1461,24
+P013,C085,Technology Consulting,Philippines,2024-01-01,2024-07-01,126.17,564,24
+P014,C096,Digital Transformation,Philippines,2022-11-01,2024-03-01,161.93,1413,12
+P015,C071,Data & Analytics,Philippines,2024-10-01,2026-04-01,113.89,1574,12
+P016,C076,Digital Transformation,Malaysia,2024-05-01,2024-10-01,168.64,1490,12
+P017,C010,Technology Consulting,Philippines,2024-02-01,2025-11-01,102.37,944,24
+P018,C029,Data & Analytics,Philippines,2024-07-01,2026-05-01,128.23,2531,8
+P019,C079,Digital Transformation,India,2022-05-01,2023-09-01,162.47,772,48
+P020,C022,Technology Consulting,Philippines,2024-09-01,2026-08-01,155.93,2395,24
+P021,C020,Technology Consulting,Singapore,2022-10-01,2023-04-01,133.18,657,24
+P022,C045,Digital Transformation,Malaysia,2023-03-01,2023-11-01,143.8,2594,24
+P023,C026,Business Process Services,Australia,2024-06-01,2025-07-01,81.17,1999,12
+P024,C013,Business Process Services,Australia,2022-01-01,2022-09-01,68.19,877,12
+P025,C003,Cloud Services,Philippines,2022-01-01,2023-05-01,139.09,1592,8
+P026,C001,Business Process Services,Australia,2024-06-01,2025-04-01,70.13,1431,48
+P027,C076,Digital Transformation,Australia,2022-01-01,2023-10-01,158.07,1333,48
+P028,C006,Data & Analytics,Singapore,2023-11-01,2025-04-01,102.43,2369,24
+P029,C038,Business Process Services,Singapore,2022-01-01,2023-08-01,78.92,2264,48
+P030,C007,Technology Consulting,Australia,2024-10-01,2025-09-01,126.67,556,48
+P031,C096,Cloud Services,Singapore,2022-10-01,2023-03-01,123.61,552,24
+P032,C013,Digital Transformation,Philippines,2022-05-01,2022-10-01,142.54,676,8
+P033,C100,Data & Analytics,Australia,2023-01-01,2024-12-01,137.39,2108,24
+P034,C019,Data & Analytics,Malaysia,2024-06-01,2025-09-01,95.54,1959,24
+P035,C024,Data & Analytics,Singapore,2023-06-01,2025-03-01,141.28,1952,24
+P036,C075,Business Process Services,Australia,2023-06-01,2024-10-01,59.1,2087,24
+P037,C100,Digital Transformation,Australia,2024-09-01,2026-08-01,115.18,2063,12
+P038,C015,Data & Analytics,Australia,2023-10-01,2024-11-01,114.35,575,12
+P039,C009,Digital Transformation,Singapore,2023-03-01,2024-05-01,143.88,847,8
+P040,C020,Technology Consulting,Malaysia,2024-03-01,2025-09-01,150.42,975,8
+P041,C030,Digital Transformation,Malaysia,2024-04-01,2025-03-01,136.65,972,8
+P042,C031,Digital Transformation,Malaysia,2024-09-01,2025-11-01,117.37,2230,24
+P043,C013,Technology Consulting,Malaysia,2023-08-01,2024-04-01,129.19,2096,8
+P044,C044,Cloud Services,Singapore,2023-01-01,2024-04-01,105.74,1427,48
+P045,C069,Business Process Services,Singapore,2024-07-01,2026-02-01,73.84,2175,24
+P046,C047,Technology Consulting,Malaysia,2022-10-01,2024-05-01,133.5,1656,48
+P047,C076,Data & Analytics,India,2023-02-01,2024-11-01,111.21,843,24
+P048,C016,Technology Consulting,Australia,2024-03-01,2024-12-01,114.46,2477,48
+P049,C029,Digital Transformation,Malaysia,2024-10-01,2025-03-01,139.02,504,12
+P050,C062,Business Process Services,Australia,2022-07-01,2023-09-01,58.68,1243,24
+P051,C057,Business Process Services,India,2023-08-01,2024-04-01,58.93,790,12
+P052,C091,Technology Consulting,Philippines,2022-12-01,2024-08-01,146.76,710,12
+P053,C081,Cloud Services,Malaysia,2022-01-01,2023-04-01,108.76,2240,12
+P054,C005,Business Process Services,India,2022-11-01,2023-12-01,61.2,822,48
+P055,C091,Cloud Services,Philippines,2023-09-01,2024-04-01,116.59,1461,12
+P056,C003,Data & Analytics,India,2023-08-01,2025-02-01,135.59,1696,48
+P057,C033,Cloud Services,Australia,2024-09-01,2026-02-01,114.05,1608,24
+P058,C005,Technology Consulting,Australia,2023-10-01,2024-08-01,146.38,2033,12
+P059,C022,Cloud Services,Malaysia,2023-01-01,2023-12-01,105.45,2535,48
+P060,C066,Technology Consulting,Malaysia,2022-06-01,2023-05-01,155.79,2380,8
+P061,C002,Technology Consulting,Philippines,2024-10-01,2025-08-01,102.28,1860,48
+P062,C054,Data & Analytics,Singapore,2023-12-01,2024-12-01,104.31,1857,48
+P063,C089,Data & Analytics,Philippines,2023-05-01,2024-06-01,132.9,1835,24
+P064,C029,Business Process Services,India,2024-08-01,2025-12-01,74.69,874,8
+P065,C100,Cloud Services,India,2024-04-01,2025-07-01,141.92,1602,8
+P066,C028,Digital Transformation,Australia,2022-04-01,2022-09-01,129.72,2592,12
+P067,C010,Technology Consulting,Malaysia,2022-08-01,2024-05-01,101.06,2118,24
+P068,C047,Data & Analytics,Australia,2023-11-01,2025-06-01,98.76,1463,12
+P069,C039,Cloud Services,Malaysia,2024-07-01,2025-03-01,113.36,2088,48
+P070,C088,Data & Analytics,Australia,2023-07-01,2025-04-01,98.31,1741,8
+P071,C087,Business Process Services,India,2023-12-01,2025-01-01,74.32,1126,48
+P072,C042,Business Process Services,Australia,2022-04-01,2023-07-01,74.62,2447,48
+P073,C005,Data & Analytics,Australia,2022-02-01,2023-05-01,127.26,2020,48
+P074,C078,Business Process Services,Philippines,2023-08-01,2025-01-01,61.28,1784,24
+P075,C012,Digital Transformation,Malaysia,2023-07-01,2024-09-01,148.47,689,12
+P076,C037,Digital Transformation,Australia,2022-06-01,2022-12-01,110.96,893,8
+P077,C015,Data & Analytics,Philippines,2024-01-01,2025-03-01,106.22,1246,24
+P078,C073,Digital Transformation,India,2022-10-01,2023-05-01,125.24,960,8
+P079,C048,Data & Analytics,Australia,2022-09-01,2023-02-01,104.96,1919,8
+P080,C073,Cloud Services,Philippines,2024-04-01,2025-06-01,97.32,1271,24
+P081,C001,Cloud Services,Philippines,2024-12-01,2025-09-01,139.93,1075,8
+P082,C076,Technology Consulting,Malaysia,2023-12-01,2025-11-01,102.09,1830,24
+P083,C009,Digital Transformation,Malaysia,2023-07-01,2024-05-01,117.89,2340,24
+P084,C020,Business Process Services,Malaysia,2024-07-01,2026-03-01,76.03,2425,8
+P085,C069,Digital Transformation,Malaysia,2023-10-01,2024-04-01,156.03,1923,48
+P086,C068,Digital Transformation,Australia,2024-12-01,2026-05-01,154.72,649,24
+P087,C019,Data & Analytics,Philippines,2022-03-01,2023-08-01,104.18,2355,48
+P088,C021,Data & Analytics,Philippines,2024-03-01,2024-08-01,102.94,778,48
+P089,C092,Digital Transformation,Malaysia,2022-08-01,2023-04-01,132.14,1196,12
+P090,C099,Cloud Services,India,2024-10-01,2026-03-01,131.19,1267,24
+P091,C090,Cloud Services,India,2024-10-01,2026-07-01,101.74,957,8
+P092,C031,Digital Transformation,Singapore,2024-08-01,2025-09-01,149.02,2014,12
+P093,C059,Digital Transformation,India,2023-08-01,2024-06-01,141.37,785,24
+P094,C022,Data & Analytics,Australia,2023-07-01,2024-05-01,140.57,2081,24
+P095,C064,Digital Transformation,Philippines,2023-07-01,2024-02-01,159.6,1807,48
+P096,C027,Business Process Services,Malaysia,2022-08-01,2023-04-01,59.98,818,12
+P097,C071,Cloud Services,India,2023-08-01,2024-06-01,98.86,1861,48
+P098,C018,Business Process Services,Singapore,2024-01-01,2024-09-01,58.46,1649,8
+P099,C044,Technology Consulting,Singapore,2022-01-01,2023-03-01,115.35,581,24
+P100,C022,Digital Transformation,Australia,2024-10-01,2025-06-01,126.83,2282,12
+P101,C046,Business Process Services,Philippines,2023-08-01,2025-04-01,55.64,765,24
+P102,C089,Data & Analytics,Australia,2024-08-01,2025-08-01,97.56,2586,24
+P103,C083,Data & Analytics,Singapore,2022-11-01,2024-05-01,115.53,2424,8
+P104,C041,Technology Consulting,Malaysia,2023-09-01,2024-03-01,145.61,2470,12
+P105,C069,Business Process Services,Philippines,2024-01-01,2024-11-01,60.96,830,48
+P106,C067,Technology Consulting,Philippines,2022-11-01,2023-04-01,108.0,580,8
+P107,C079,Data & Analytics,Singapore,2024-02-01,2024-08-01,140.86,2336,48
+P108,C074,Technology Consulting,India,2024-04-01,2025-03-01,156.08,1192,12
+P109,C043,Technology Consulting,India,2022-11-01,2023-12-01,140.98,2298,8
+P110,C073,Data & Analytics,Australia,2022-09-01,2023-10-01,136.22,1402,12
+P111,C017,Business Process Services,Australia,2023-04-01,2024-04-01,67.35,1504,48
+P112,C045,Cloud Services,Malaysia,2024-12-01,2026-11-01,114.49,2345,12
+P113,C082,Business Process Services,Singapore,2024-07-01,2025-05-01,64.52,681,12
+P114,C080,Technology Consulting,Singapore,2023-01-01,2024-02-01,113.83,1051,24
+P115,C007,Data & Analytics,Philippines,2023-04-01,2024-07-01,109.84,906,12
+P116,C015,Data & Analytics,Singapore,2023-07-01,2024-06-01,115.12,891,24
+P117,C078,Cloud Services,India,2024-11-01,2026-03-01,114.18,647,24
+P118,C061,Digital Transformation,India,2022-10-01,2023-04-01,132.91,838,12
+P119,C064,Data & Analytics,Philippines,2022-05-01,2023-04-01,139.06,997,12
+P120,C005,Cloud Services,Australia,2024-01-01,2024-09-01,103.09,1113,24
+P121,C046,Data & Analytics,India,2022-01-01,2022-10-01,106.8,2136,24
+P122,C045,Technology Consulting,India,2022-02-01,2023-04-01,134.71,1329,48
+P123,C025,Digital Transformation,Singapore,2024-10-01,2025-06-01,130.12,1612,8
+P124,C055,Data & Analytics,Philippines,2024-10-01,2025-07-01,113.48,1828,48
+P125,C033,Data & Analytics,Singapore,2024-09-01,2026-07-01,118.07,1553,12
+P126,C044,Digital Transformation,Philippines,2023-07-01,2024-03-01,124.55,1628,24
+P127,C055,Technology Consulting,Malaysia,2024-03-01,2024-12-01,136.23,1989,12
+P128,C045,Business Process Services,Australia,2022-01-01,2022-06-01,52.18,2156,8
+P129,C076,Data & Analytics,Malaysia,2023-05-01,2023-11-01,125.92,1078,24
+P130,C092,Business Process Services,Australia,2024-12-01,2026-10-01,69.12,1335,48
+P131,C072,Digital Transformation,Philippines,2022-06-01,2023-05-01,116.31,2074,8
+P132,C002,Cloud Services,Malaysia,2023-06-01,2025-02-01,110.81,2455,48
+P133,C100,Data & Analytics,India,2022-09-01,2023-05-01,116.8,893,24
+P134,C044,Digital Transformation,Malaysia,2024-04-01,2025-07-01,120.68,1408,8
+P135,C097,Business Process Services,Malaysia,2023-06-01,2025-02-01,63.95,2032,24
+P136,C058,Data & Analytics,Malaysia,2023-04-01,2024-04-01,118.78,932,24
+P137,C066,Digital Transformation,Malaysia,2023-02-01,2024-12-01,108.97,1398,8
+P138,C055,Business Process Services,Australia,2023-07-01,2025-06-01,68.16,1252,24
+P139,C038,Data & Analytics,India,2023-06-01,2024-11-01,113.28,1978,12
+P140,C042,Data & Analytics,Philippines,2022-07-01,2024-06-01,132.72,2145,48
+P141,C005,Technology Consulting,Malaysia,2022-04-01,2023-02-01,141.63,1932,8
+P142,C008,Business Process Services,Australia,2024-06-01,2026-03-01,52.31,2218,8
+P143,C044,Digital Transformation,Singapore,2022-01-01,2023-10-01,124.7,1392,24
+P144,C031,Data & Analytics,India,2023-03-01,2023-08-01,99.14,748,24
+P145,C004,Data & Analytics,Singapore,2024-03-01,2025-10-01,129.85,923,8
+P146,C009,Digital Transformation,India,2022-05-01,2024-02-01,165.69,1591,12
+P147,C056,Cloud Services,Australia,2023-11-01,2024-04-01,123.29,1085,8
+P148,C078,Digital Transformation,India,2022-10-01,2024-08-01,148.23,2412,8
+P149,C021,Data & Analytics,India,2023-03-01,2023-12-01,124.88,1429,12
+P150,C070,Data & Analytics,Malaysia,2022-09-01,2023-11-01,122.25,1987,24
+P151,C058,Business Process Services,Malaysia,2024-05-01,2025-02-01,63.33,1928,48
+P152,C060,Business Process Services,Malaysia,2022-06-01,2024-04-01,69.63,1246,12
+P153,C084,Cloud Services,Philippines,2022-05-01,2024-02-01,133.53,729,48
+P154,C023,Business Process Services,Australia,2024-12-01,2025-11-01,60.21,1492,12
+P155,C021,Data & Analytics,India,2024-01-01,2025-07-01,103.43,1509,48
+P156,C080,Data & Analytics,Australia,2024-08-01,2026-02-01,117.81,1828,12
+P157,C015,Digital Transformation,Singapore,2024-08-01,2026-05-01,142.76,1991,12
+P158,C069,Digital Transformation,Malaysia,2022-05-01,2023-02-01,121.17,2177,8
+P159,C091,Business Process Services,Malaysia,2022-02-01,2023-02-01,61.48,2476,8
+P160,C067,Digital Transformation,India,2024-03-01,2024-10-01,163.91,714,12
+P161,C073,Digital Transformation,India,2023-12-01,2024-08-01,161.45,1079,24
+P162,C022,Data & Analytics,Singapore,2023-01-01,2024-10-01,117.1,1173,24
+P163,C087,Business Process Services,India,2023-08-01,2025-03-01,75.04,1822,12
+P164,C016,Business Process Services,Malaysia,2023-11-01,2025-04-01,62.64,2342,24
+P165,C040,Digital Transformation,Australia,2023-07-01,2024-03-01,111.24,2302,8
+P166,C054,Data & Analytics,Australia,2024-12-01,2026-10-01,133.43,602,24
+P167,C066,Data & Analytics,Australia,2024-05-01,2025-10-01,103.79,1951,12
+P168,C099,Cloud Services,Australia,2022-09-01,2024-06-01,108.3,2470,8
+P169,C009,Data & Analytics,Philippines,2023-07-01,2024-04-01,128.98,1257,8
+P170,C049,Technology Consulting,Australia,2022-06-01,2022-12-01,113.71,943,8
+P171,C002,Business Process Services,Singapore,2022-01-01,2023-01-01,52.91,1168,24
+P172,C008,Cloud Services,Malaysia,2023-11-01,2025-07-01,113.12,1945,48
+P173,C006,Digital Transformation,Malaysia,2023-03-01,2024-03-01,120.65,1476,48
+P174,C092,Digital Transformation,India,2024-09-01,2025-04-01,121.6,1865,12
+P175,C020,Cloud Services,Singapore,2022-09-01,2023-07-01,130.19,1198,24
+P176,C011,Technology Consulting,India,2024-10-01,2025-07-01,100.39,1219,48
+P177,C067,Business Process Services,Australia,2023-06-01,2024-05-01,58.54,1750,48
+P178,C036,Technology Consulting,Philippines,2023-05-01,2025-04-01,134.61,1211,8
+P179,C064,Data & Analytics,Australia,2022-10-01,2024-05-01,94.27,849,24
+P180,C066,Data & Analytics,Australia,2024-04-01,2025-10-01,128.32,2208,12
+P181,C008,Business Process Services,India,2023-11-01,2025-02-01,73.24,929,48
+P182,C051,Technology Consulting,Singapore,2022-11-01,2024-08-01,127.38,1529,24
+P183,C038,Digital Transformation,Malaysia,2023-10-01,2025-08-01,161.41,2263,12
+P184,C061,Cloud Services,India,2023-11-01,2024-10-01,119.48,1401,12
+P185,C012,Cloud Services,Malaysia,2023-07-01,2023-12-01,141.99,515,8
+P186,C062,Technology Consulting,Australia,2023-07-01,2024-05-01,111.15,1271,48
+P187,C096,Cloud Services,Singapore,2023-09-01,2025-06-01,109.0,2102,8
+P188,C040,Technology Consulting,Singapore,2022-12-01,2024-03-01,113.83,817,48
+P189,C097,Data & Analytics,India,2024-06-01,2026-02-01,142.73,834,48
+P190,C056,Business Process Services,Philippines,2023-04-01,2024-06-01,55.52,1632,48
+P191,C071,Data & Analytics,India,2022-03-01,2023-06-01,123.19,1654,24
+P192,C017,Technology Consulting,Malaysia,2022-07-01,2024-01-01,116.99,1411,8
+P193,C099,Business Process Services,Philippines,2022-11-01,2024-01-01,62.46,1809,12
+P194,C030,Business Process Services,India,2023-07-01,2024-07-01,62.05,980,12
+P195,C062,Digital Transformation,Malaysia,2023-10-01,2025-09-01,137.64,968,12
+P196,C072,Technology Consulting,Singapore,2023-01-01,2024-11-01,109.81,1369,24
+P197,C086,Data & Analytics,Malaysia,2023-01-01,2023-06-01,113.4,2459,24
+P198,C094,Cloud Services,Philippines,2023-03-01,2024-10-01,111.69,2216,12
+P199,C046,Technology Consulting,Australia,2024-07-01,2025-06-01,155.96,1265,8
+P200,C065,Data & Analytics,Singapore,2024-01-01,2025-11-01,134.85,2545,48
+P201,C068,Business Process Services,Malaysia,2024-06-01,2025-04-01,69.97,547,24
+P202,C017,Digital Transformation,India,2023-05-01,2025-02-01,125.5,1708,24
+P203,C043,Cloud Services,Philippines,2023-01-01,2023-09-01,136.68,1785,12
+P204,C093,Digital Transformation,Singapore,2022-05-01,2022-10-01,144.54,2207,48
+P205,C070,Digital Transformation,Singapore,2023-03-01,2024-05-01,126.64,1807,8
+P206,C056,Data & Analytics,India,2023-08-01,2025-04-01,94.17,1853,12
+P207,C051,Technology Consulting,India,2024-05-01,2026-03-01,116.86,2550,48
+P208,C048,Technology Consulting,Australia,2022-08-01,2023-07-01,149.19,2542,24
+P209,C086,Data & Analytics,Singapore,2022-09-01,2023-02-01,135.61,977,24
+P210,C032,Cloud Services,Singapore,2023-09-01,2024-12-01,146.19,1043,12
+P211,C078,Business Process Services,Philippines,2022-03-01,2024-01-01,78.16,1515,48
+P212,C009,Business Process Services,Singapore,2023-12-01,2024-07-01,65.86,1866,8
+P213,C043,Technology Consulting,Singapore,2023-01-01,2023-06-01,133.16,1181,12
+P214,C100,Data & Analytics,Singapore,2022-11-01,2024-10-01,140.62,1552,8
+P215,C031,Digital Transformation,Malaysia,2023-11-01,2025-04-01,130.26,2040,12
+P216,C034,Cloud Services,India,2022-05-01,2024-02-01,134.69,2260,24
+P217,C075,Cloud Services,Philippines,2024-10-01,2025-03-01,98.62,866,8
+P218,C051,Technology Consulting,Australia,2022-01-01,2022-06-01,129.72,1436,24
+P219,C025,Data & Analytics,India,2023-10-01,2024-03-01,94.81,1915,8
+P220,C054,Digital Transformation,India,2022-01-01,2023-07-01,162.37,1158,24
+P221,C075,Cloud Services,Australia,2022-08-01,2024-01-01,132.45,757,8
+P222,C045,Digital Transformation,Singapore,2024-12-01,2026-05-01,128.93,2071,48
+P223,C070,Business Process Services,Malaysia,2024-12-01,2025-09-01,56.98,861,12
+P224,C002,Data & Analytics,India,2022-07-01,2023-12-01,94.7,1201,48
+P225,C090,Technology Consulting,Singapore,2024-03-01,2024-09-01,113.79,1447,8
+P226,C041,Digital Transformation,Australia,2024-09-01,2025-08-01,135.26,1009,12
+P227,C008,Cloud Services,Singapore,2023-01-01,2023-11-01,101.53,757,12
+P228,C011,Data & Analytics,Philippines,2022-04-01,2023-05-01,116.87,2178,12
+P229,C036,Digital Transformation,Singapore,2022-02-01,2022-07-01,122.33,905,48
+P230,C041,Digital Transformation,Singapore,2024-09-01,2025-05-01,132.61,2097,24
+P231,C040,Data & Analytics,Australia,2024-03-01,2024-11-01,114.65,726,24
+P232,C030,Data & Analytics,India,2022-05-01,2024-04-01,107.83,2395,12
+P233,C005,Digital Transformation,Malaysia,2024-08-01,2026-01-01,120.24,1569,24
+P234,C048,Technology Consulting,Australia,2024-06-01,2024-12-01,103.5,1317,12
+P235,C059,Technology Consulting,Philippines,2023-05-01,2024-12-01,133.87,2339,12
+P236,C020,Data & Analytics,Philippines,2023-04-01,2024-06-01,125.68,1193,24
+P237,C084,Data & Analytics,Singapore,2024-08-01,2026-05-01,94.57,1273,24
+P238,C092,Business Process Services,Philippines,2024-08-01,2025-03-01,66.34,1495,48
+P239,C086,Cloud Services,Philippines,2023-10-01,2025-06-01,116.62,2305,48
+P240,C072,Cloud Services,Philippines,2023-09-01,2025-07-01,105.6,1690,24
+P241,C097,Cloud Services,Philippines,2022-12-01,2023-10-01,116.43,2570,48
+P242,C079,Technology Consulting,Australia,2022-05-01,2023-01-01,131.21,2298,12
+P243,C064,Data & Analytics,Australia,2024-03-01,2025-02-01,136.64,1441,12
+P244,C059,Cloud Services,Philippines,2024-04-01,2026-03-01,149.54,1853,8
+P245,C074,Business Process Services,India,2024-07-01,2025-01-01,69.94,1663,48
+P246,C002,Cloud Services,Malaysia,2023-01-01,2023-09-01,130.14,579,48
+P247,C096,Data & Analytics,India,2024-11-01,2025-07-01,114.02,1091,48
+P248,C064,Business Process Services,Philippines,2023-01-01,2023-11-01,62.09,781,12
+P249,C004,Data & Analytics,Singapore,2022-03-01,2024-01-01,108.98,1354,12
+P250,C087,Technology Consulting,Australia,2023-11-01,2025-08-01,102.31,1227,8

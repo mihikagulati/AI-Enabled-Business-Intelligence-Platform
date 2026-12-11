@@ -1,0 +1,20 @@
+feature,importance
+required_hours,1839.5146005012393
+capacity_gap_hours,492.3948219243136
+billable_hours,251.35207384612167
+demand_lag_1,148.6867688464617
+month_sin,34.85544559927594
+productive_capacity_hours,30.052685028976363
+country_India,28.410030511209904
+country_Philippines,12.958098557931498
+month_cos,12.599020083343543
+business_unit_Data & Analytics,8.999357681473612
+country_Australia,3.7192852582370732
+business_unit_Cloud Services,3.0491872792118784
+business_unit_Technology Consulting,2.8753931465776987
+country_Malaysia,0.7505223018044944
+business_unit_Digital Transformation,0.0189905157475323
+business_unit_Business Process Services,-0.1814126107304901
+country_Singapore,-0.24169273738934863
+demand_lag_3,-14.436827203754934
+demand_rolling_3,-30.964556612556315

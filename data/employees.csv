@@ -1,0 +1,1001 @@
+employee_id,country,business_unit,job_level,base_monthly_salary_sgd,experience_years
+E0001,Australia,Digital Transformation,Consultant,6881.31,14
+E0002,India,Technology Consulting,Manager,4409.5,7
+E0003,Philippines,Business Process Services,Consultant,2724.36,15
+E0004,Malaysia,Data & Analytics,Consultant,3515.98,9
+E0005,Singapore,Cloud Services,Senior Consultant,8795.03,6
+E0006,Philippines,Technology Consulting,Consultant,2078.39,1
+E0007,Australia,Data & Analytics,Senior Consultant,13132.42,10
+E0008,Australia,Technology Consulting,Consultant,9048.95,10
+E0009,Singapore,Cloud Services,Analyst,4922.41,15
+E0010,India,Cloud Services,Senior Consultant,3326.2,11
+E0011,India,Data & Analytics,Analyst,1631.49,1
+E0012,Philippines,Business Process Services,Analyst,1756.67,9
+E0013,Malaysia,Technology Consulting,Consultant,2834.67,12
+E0014,Australia,Digital Transformation,Senior Consultant,10196.7,8
+E0015,India,Cloud Services,Senior Consultant,2934.22,7
+E0016,India,Business Process Services,Analyst,1816.64,13
+E0017,Malaysia,Data & Analytics,Analyst,2145.0,10
+E0018,Singapore,Cloud Services,Manager,11337.42,11
+E0019,Australia,Cloud Services,Analyst,6087.51,7
+E0020,Malaysia,Data & Analytics,Analyst,2194.89,5
+E0021,Australia,Business Process Services,Analyst,5393.77,8
+E0022,India,Cloud Services,Consultant,2241.79,15
+E0023,Philippines,Cloud Services,Senior Consultant,3342.29,10
+E0024,Philippines,Data & Analytics,Senior Consultant,3611.71,11
+E0025,Australia,Technology Consulting,Senior Consultant,13034.47,2
+E0026,Singapore,Data & Analytics,Analyst,4364.58,15
+E0027,India,Cloud Services,Consultant,2472.87,4
+E0028,Singapore,Digital Transformation,Consultant,7284.86,15
+E0029,Singapore,Data & Analytics,Analyst,5356.29,7
+E0030,Malaysia,Business Process Services,Analyst,2494.53,14
+E0031,Australia,Data & Analytics,Analyst,6216.26,14
+E0032,Philippines,Technology Consulting,Analyst,1875.17,12
+E0033,India,Technology Consulting,Consultant,2325.73,14
+E0034,India,Cloud Services,Senior Consultant,2727.27,10
+E0035,India,Digital Transformation,Analyst,1876.76,13
+E0036,Singapore,Digital Transformation,Consultant,6666.93,3
+E0037,Singapore,Data & Analytics,Senior Consultant,10220.84,2
+E0038,India,Technology Consulting,Senior Consultant,3072.56,9
+E0039,India,Digital Transformation,Senior Consultant,2723.36,13
+E0040,Malaysia,Data & Analytics,Consultant,3209.35,12
+E0041,India,Business Process Services,Senior Consultant,3196.88,8
+E0042,Australia,Digital Transformation,Analyst,5886.58,8
+E0043,Australia,Cloud Services,Consultant,7615.32,10
+E0044,India,Cloud Services,Analyst,1526.16,14
+E0045,Australia,Business Process Services,Consultant,8066.11,13
+E0046,Australia,Digital Transformation,Consultant,7700.67,2
+E0047,India,Data & Analytics,Analyst,1882.62,9
+E0048,India,Data & Analytics,Senior Consultant,2876.99,6
+E0049,Malaysia,Cloud Services,Analyst,2270.16,12
+E0050,Singapore,Cloud Services,Analyst,4573.67,8
+E0051,Singapore,Technology Consulting,Analyst,4938.34,15
+E0052,Singapore,Business Process Services,Consultant,6498.6,7
+E0053,Australia,Business Process Services,Analyst,6258.73,11
+E0054,Malaysia,Digital Transformation,Consultant,3632.0,2
+E0055,Australia,Cloud Services,Analyst,5613.4,14
+E0056,Australia,Business Process Services,Senior Consultant,12270.85,3
+E0057,India,Cloud Services,Manager,3584.4,6
+E0058,Malaysia,Cloud Services,Consultant,2971.89,13
+E0059,Singapore,Business Process Services,Consultant,6429.25,15
+E0060,Singapore,Data & Analytics,Senior Consultant,8098.89,8
+E0061,Malaysia,Digital Transformation,Manager,6294.63,8
+E0062,India,Data & Analytics,Consultant,2317.69,1
+E0063,Malaysia,Technology Consulting,Senior Consultant,4983.45,15
+E0064,Australia,Cloud Services,Manager,15275.58,1
+E0065,Malaysia,Data & Analytics,Senior Consultant,4784.69,1
+E0066,Malaysia,Data & Analytics,Consultant,3100.22,8
+E0067,Malaysia,Cloud Services,Analyst,2069.7,1
+E0068,India,Digital Transformation,Analyst,1451.98,3
+E0069,Singapore,Business Process Services,Consultant,6802.24,10
+E0070,India,Data & Analytics,Consultant,2527.07,11
+E0071,India,Technology Consulting,Consultant,1880.43,5
+E0072,India,Cloud Services,Consultant,2238.01,12
+E0073,Philippines,Data & Analytics,Consultant,2580.73,10
+E0074,India,Business Process Services,Senior Consultant,3502.72,4
+E0075,Singapore,Cloud Services,Analyst,4941.11,11
+E0076,India,Data & Analytics,Analyst,1709.36,9
+E0077,India,Data & Analytics,Senior Consultant,3378.27,13
+E0078,Malaysia,Data & Analytics,Senior Consultant,5139.68,3
+E0079,Malaysia,Business Process Services,Manager,5391.06,4
+E0080,Australia,Technology Consulting,Senior Consultant,13083.11,5
+E0081,Malaysia,Digital Transformation,Senior Consultant,3980.22,6
+E0082,India,Technology Consulting,Analyst,1816.42,14
+E0083,Australia,Business Process Services,Consultant,6984.18,11
+E0084,Singapore,Cloud Services,Analyst,4428.39,9
+E0085,Singapore,Technology Consulting,Consultant,5532.59,9
+E0086,Singapore,Cloud Services,Manager,12147.18,14
+E0087,Australia,Cloud Services,Analyst,5701.85,7
+E0088,India,Cloud Services,Consultant,1979.56,4
+E0089,Singapore,Business Process Services,Analyst,4803.47,3
+E0090,India,Technology Consulting,Analyst,1601.67,5
+E0091,Singapore,Digital Transformation,Analyst,5266.45,10
+E0092,Malaysia,Business Process Services,Analyst,2683.05,8
+E0093,India,Digital Transformation,Manager,4371.32,7
+E0094,India,Technology Consulting,Consultant,1952.11,8
+E0095,India,Technology Consulting,Senior Consultant,2994.19,15
+E0096,Malaysia,Cloud Services,Consultant,3596.79,15
+E0097,India,Digital Transformation,Analyst,1446.42,3
+E0098,Singapore,Digital Transformation,Analyst,4738.78,2
+E0099,Singapore,Cloud Services,Senior Consultant,10676.18,4
+E0100,Philippines,Business Process Services,Analyst,2043.36,13
+E0101,Philippines,Digital Transformation,Manager,4438.53,7
+E0102,Malaysia,Cloud Services,Analyst,2520.53,13
+E0103,India,Technology Consulting,Consultant,2171.45,10
+E0104,Philippines,Technology Consulting,Senior Consultant,3744.61,9
+E0105,Australia,Digital Transformation,Analyst,5156.85,5
+E0106,Australia,Business Process Services,Analyst,5359.48,6
+E0107,India,Cloud Services,Manager,4323.21,3
+E0108,India,Technology Consulting,Analyst,1517.61,8
+E0109,Singapore,Business Process Services,Consultant,6823.8,5
+E0110,Philippines,Business Process Services,Consultant,2292.88,5
+E0111,India,Business Process Services,Analyst,1841.39,1
+E0112,India,Cloud Services,Senior Consultant,3495.53,12
+E0113,India,Digital Transformation,Senior Consultant,3183.15,15
+E0114,Malaysia,Digital Transformation,Consultant,3461.98,8
+E0115,Singapore,Cloud Services,Senior Consultant,8777.89,9
+E0116,Philippines,Business Process Services,Analyst,1796.9,14
+E0117,Australia,Digital Transformation,Analyst,5455.47,8
+E0118,Australia,Data & Analytics,Consultant,8866.13,10
+E0119,India,Data & Analytics,Manager,4585.13,7
+E0120,Malaysia,Cloud Services,Analyst,2689.55,8
+E0121,Malaysia,Cloud Services,Analyst,2671.78,8
+E0122,Malaysia,Digital Transformation,Consultant,3641.21,11
+E0123,Singapore,Data & Analytics,Senior Consultant,8656.87,10
+E0124,India,Cloud Services,Analyst,1863.75,8
+E0125,Singapore,Cloud Services,Consultant,6638.87,2
+E0126,India,Business Process Services,Senior Consultant,3115.83,14
+E0127,India,Business Process Services,Consultant,2239.85,14
+E0128,Singapore,Cloud Services,Analyst,4644.81,3
+E0129,Singapore,Technology Consulting,Analyst,4565.76,5
+E0130,Malaysia,Business Process Services,Consultant,2951.66,15
+E0131,Singapore,Cloud Services,Consultant,5685.73,5
+E0132,Philippines,Digital Transformation,Senior Consultant,3476.41,13
+E0133,Malaysia,Data & Analytics,Consultant,3572.25,12
+E0134,India,Business Process Services,Consultant,2285.9,13
+E0135,Malaysia,Data & Analytics,Manager,6118.26,1
+E0136,Singapore,Cloud Services,Consultant,6360.76,8
+E0137,Philippines,Data & Analytics,Consultant,2374.37,9
+E0138,India,Technology Consulting,Manager,3815.43,13
+E0139,Australia,Data & Analytics,Analyst,6581.28,4
+E0140,Singapore,Data & Analytics,Senior Consultant,8572.18,5
+E0141,India,Cloud Services,Senior Consultant,3397.31,3
+E0142,India,Digital Transformation,Analyst,1778.69,12
+E0143,Philippines,Digital Transformation,Consultant,2453.91,15
+E0144,Malaysia,Cloud Services,Analyst,2661.31,3
+E0145,India,Business Process Services,Analyst,1546.57,4
+E0146,India,Data & Analytics,Consultant,2451.87,5
+E0147,India,Technology Consulting,Analyst,1763.56,14
+E0148,India,Digital Transformation,Senior Consultant,3475.9,7
+E0149,India,Digital Transformation,Manager,4386.38,5
+E0150,Singapore,Digital Transformation,Senior Consultant,10404.28,5
+E0151,Australia,Business Process Services,Analyst,6887.58,9
+E0152,Philippines,Business Process Services,Analyst,1756.89,6
+E0153,Singapore,Digital Transformation,Analyst,5334.1,3
+E0154,Malaysia,Data & Analytics,Analyst,2576.1,13
+E0155,Singapore,Cloud Services,Manager,12175.38,7
+E0156,Malaysia,Data & Analytics,Consultant,3609.87,4
+E0157,India,Data & Analytics,Analyst,1597.74,11
+E0158,Malaysia,Cloud Services,Senior Consultant,4731.13,12
+E0159,Australia,Digital Transformation,Consultant,7054.26,3
+E0160,Australia,Business Process Services,Analyst,5506.4,2
+E0161,Singapore,Digital Transformation,Analyst,5373.27,1
+E0162,Philippines,Business Process Services,Consultant,2325.52,12
+E0163,India,Data & Analytics,Senior Consultant,3088.64,10
+E0164,Singapore,Digital Transformation,Analyst,4503.5,12
+E0165,Malaysia,Digital Transformation,Manager,6064.7,10
+E0166,India,Digital Transformation,Senior Consultant,3482.67,7
+E0167,Australia,Business Process Services,Senior Consultant,12975.17,9
+E0168,Australia,Digital Transformation,Analyst,5226.21,11
+E0169,India,Digital Transformation,Analyst,1687.04,6
+E0170,Philippines,Digital Transformation,Senior Consultant,3445.83,14
+E0171,India,Technology Consulting,Analyst,1706.57,14
+E0172,India,Cloud Services,Consultant,2165.2,13
+E0173,India,Digital Transformation,Senior Consultant,3093.0,15
+E0174,Philippines,Cloud Services,Analyst,1784.82,6
+E0175,Singapore,Business Process Services,Senior Consultant,9656.85,2
+E0176,Singapore,Cloud Services,Manager,12353.64,8
+E0177,India,Technology Consulting,Senior Consultant,3163.34,12
+E0178,Philippines,Data & Analytics,Consultant,2628.84,12
+E0179,Philippines,Cloud Services,Senior Consultant,3736.46,6
+E0180,Australia,Data & Analytics,Consultant,7619.31,5
+E0181,Philippines,Cloud Services,Senior Consultant,3793.8,7
+E0182,Philippines,Business Process Services,Senior Consultant,3849.21,13
+E0183,India,Cloud Services,Senior Consultant,2858.39,1
+E0184,India,Cloud Services,Analyst,1690.93,5
+E0185,Australia,Cloud Services,Analyst,5613.56,4
+E0186,Malaysia,Business Process Services,Analyst,2572.2,13
+E0187,India,Business Process Services,Consultant,2027.6,8
+E0188,Singapore,Business Process Services,Consultant,6834.24,2
+E0189,Australia,Data & Analytics,Consultant,7412.3,4
+E0190,India,Data & Analytics,Consultant,2207.35,1
+E0191,Philippines,Business Process Services,Senior Consultant,3948.39,8
+E0192,India,Data & Analytics,Manager,4031.16,15
+E0193,Singapore,Business Process Services,Analyst,5424.52,9
+E0194,Australia,Business Process Services,Senior Consultant,13294.57,14
+E0195,Singapore,Cloud Services,Consultant,7230.96,12
+E0196,Singapore,Digital Transformation,Consultant,5848.44,14
+E0197,Malaysia,Business Process Services,Analyst,2630.15,5
+E0198,Philippines,Digital Transformation,Senior Consultant,2991.56,15
+E0199,Singapore,Data & Analytics,Manager,11954.68,4
+E0200,India,Technology Consulting,Senior Consultant,3544.79,7
+E0201,Australia,Business Process Services,Manager,16060.71,11
+E0202,Philippines,Technology Consulting,Manager,4604.79,5
+E0203,India,Technology Consulting,Consultant,2125.99,4
+E0204,Singapore,Business Process Services,Consultant,7108.98,2
+E0205,Singapore,Data & Analytics,Consultant,6908.64,1
+E0206,India,Cloud Services,Manager,4140.38,8
+E0207,Singapore,Technology Consulting,Analyst,5449.01,15
+E0208,Malaysia,Digital Transformation,Consultant,2940.75,4
+E0209,Singapore,Business Process Services,Senior Consultant,8493.03,7
+E0210,India,Technology Consulting,Analyst,1720.69,15
+E0211,Malaysia,Cloud Services,Senior Consultant,5297.02,12
+E0212,Malaysia,Cloud Services,Consultant,2957.37,1
+E0213,Singapore,Cloud Services,Manager,11422.53,8
+E0214,Australia,Technology Consulting,Senior Consultant,10345.46,3
+E0215,Australia,Technology Consulting,Analyst,6649.01,4
+E0216,Australia,Business Process Services,Senior Consultant,10647.86,4
+E0217,Singapore,Data & Analytics,Analyst,4879.65,10
+E0218,Singapore,Digital Transformation,Consultant,7457.2,3
+E0219,Philippines,Business Process Services,Consultant,2048.74,4
+E0220,India,Technology Consulting,Senior Consultant,3244.06,4
+E0221,India,Digital Transformation,Analyst,1656.08,6
+E0222,India,Technology Consulting,Analyst,1802.19,10
+E0223,Malaysia,Technology Consulting,Senior Consultant,4438.55,6
+E0224,Philippines,Data & Analytics,Consultant,2335.45,5
+E0225,India,Data & Analytics,Consultant,1980.84,8
+E0226,Philippines,Cloud Services,Analyst,1930.04,10
+E0227,Singapore,Digital Transformation,Analyst,5291.39,1
+E0228,Malaysia,Digital Transformation,Senior Consultant,4134.24,14
+E0229,Malaysia,Business Process Services,Analyst,2323.29,14
+E0230,Singapore,Digital Transformation,Consultant,7266.16,10
+E0231,Singapore,Cloud Services,Manager,10507.53,9
+E0232,India,Technology Consulting,Analyst,1550.39,11
+E0233,Philippines,Digital Transformation,Senior Consultant,3537.46,7
+E0234,Malaysia,Technology Consulting,Analyst,2280.55,6
+E0235,Philippines,Data & Analytics,Senior Consultant,3242.02,6
+E0236,Australia,Cloud Services,Senior Consultant,11460.93,3
+E0237,India,Business Process Services,Senior Consultant,2885.22,13
+E0238,Australia,Business Process Services,Analyst,6053.33,5
+E0239,Singapore,Data & Analytics,Consultant,6903.06,5
+E0240,Singapore,Digital Transformation,Senior Consultant,9637.9,15
+E0241,Australia,Business Process Services,Analyst,5267.6,8
+E0242,Australia,Cloud Services,Analyst,6619.94,10
+E0243,India,Data & Analytics,Analyst,1489.11,4
+E0244,India,Technology Consulting,Manager,4512.07,5
+E0245,Malaysia,Cloud Services,Senior Consultant,4445.91,11
+E0246,Philippines,Digital Transformation,Consultant,2603.59,7
+E0247,Malaysia,Data & Analytics,Senior Consultant,4231.13,3
+E0248,India,Technology Consulting,Consultant,1993.2,13
+E0249,India,Technology Consulting,Consultant,2198.04,7
+E0250,India,Data & Analytics,Consultant,1891.74,11
+E0251,Malaysia,Data & Analytics,Consultant,2936.29,6
+E0252,Philippines,Data & Analytics,Analyst,1920.97,9
+E0253,India,Business Process Services,Senior Consultant,3512.88,12
+E0254,India,Data & Analytics,Senior Consultant,2788.81,14
+E0255,India,Business Process Services,Analyst,1839.13,4
+E0256,Australia,Cloud Services,Consultant,8714.04,11
+E0257,Australia,Cloud Services,Analyst,6665.43,14
+E0258,Singapore,Cloud Services,Manager,13085.18,10
+E0259,Singapore,Technology Consulting,Manager,12995.24,3
+E0260,Malaysia,Digital Transformation,Manager,6125.77,3
+E0261,Singapore,Technology Consulting,Analyst,5098.45,4
+E0262,Australia,Digital Transformation,Analyst,6754.4,2
+E0263,India,Technology Consulting,Analyst,1452.26,12
+E0264,Singapore,Data & Analytics,Analyst,4605.56,15
+E0265,Philippines,Technology Consulting,Analyst,1569.13,8
+E0266,Singapore,Technology Consulting,Analyst,5525.53,9
+E0267,India,Cloud Services,Manager,4111.36,12
+E0268,Singapore,Cloud Services,Analyst,5131.44,7
+E0269,Singapore,Technology Consulting,Analyst,5373.89,8
+E0270,Singapore,Digital Transformation,Senior Consultant,10813.3,9
+E0271,Singapore,Business Process Services,Consultant,5840.48,5
+E0272,Singapore,Business Process Services,Senior Consultant,10271.87,1
+E0273,Singapore,Business Process Services,Consultant,7255.47,9
+E0274,Malaysia,Data & Analytics,Senior Consultant,4012.03,13
+E0275,Malaysia,Technology Consulting,Consultant,3443.93,2
+E0276,India,Data & Analytics,Consultant,2104.12,4
+E0277,India,Business Process Services,Senior Consultant,3332.21,4
+E0278,India,Technology Consulting,Consultant,2209.27,13
+E0279,Philippines,Business Process Services,Analyst,1670.26,8
+E0280,Philippines,Cloud Services,Consultant,2137.36,9
+E0281,Singapore,Cloud Services,Analyst,4314.79,10
+E0282,Singapore,Business Process Services,Senior Consultant,8303.4,5
+E0283,India,Business Process Services,Analyst,1718.21,11
+E0284,India,Cloud Services,Analyst,1576.45,1
+E0285,Malaysia,Cloud Services,Analyst,2195.98,2
+E0286,India,Digital Transformation,Senior Consultant,3373.63,13
+E0287,Singapore,Digital Transformation,Analyst,5148.27,10
+E0288,India,Digital Transformation,Consultant,2225.85,3
+E0289,India,Digital Transformation,Senior Consultant,3606.25,7
+E0290,Singapore,Data & Analytics,Analyst,4707.42,1
+E0291,Australia,Business Process Services,Senior Consultant,12768.8,11
+E0292,Singapore,Business Process Services,Analyst,4253.64,12
+E0293,Philippines,Business Process Services,Analyst,1929.51,5
+E0294,Singapore,Cloud Services,Consultant,7452.47,6
+E0295,Australia,Cloud Services,Manager,16780.49,4
+E0296,Philippines,Digital Transformation,Analyst,1843.02,6
+E0297,Philippines,Technology Consulting,Consultant,2491.27,5
+E0298,Australia,Data & Analytics,Analyst,5735.92,4
+E0299,Australia,Business Process Services,Consultant,8430.76,7
+E0300,Malaysia,Digital Transformation,Consultant,3459.58,13
+E0301,Australia,Business Process Services,Consultant,9195.75,12
+E0302,Singapore,Technology Consulting,Consultant,6485.3,5
+E0303,India,Data & Analytics,Analyst,1432.85,15
+E0304,India,Digital Transformation,Consultant,2263.27,4
+E0305,Philippines,Digital Transformation,Consultant,2125.7,14
+E0306,India,Technology Consulting,Consultant,2031.54,5
+E0307,India,Business Process Services,Analyst,1565.25,9
+E0308,Malaysia,Technology Consulting,Consultant,3421.79,4
+E0309,India,Business Process Services,Consultant,1991.31,12
+E0310,Singapore,Data & Analytics,Analyst,4386.16,5
+E0311,India,Business Process Services,Analyst,1424.76,14
+E0312,India,Technology Consulting,Consultant,2446.34,2
+E0313,India,Data & Analytics,Senior Consultant,3375.18,8
+E0314,India,Technology Consulting,Analyst,1422.27,3
+E0315,India,Business Process Services,Senior Consultant,2738.58,14
+E0316,India,Technology Consulting,Consultant,2238.73,7
+E0317,India,Technology Consulting,Senior Consultant,2981.89,11
+E0318,Malaysia,Data & Analytics,Consultant,3292.86,14
+E0319,India,Digital Transformation,Consultant,2156.84,9
+E0320,Philippines,Cloud Services,Consultant,2704.79,1
+E0321,Philippines,Technology Consulting,Manager,4269.72,4
+E0322,India,Technology Consulting,Consultant,2318.24,4
+E0323,India,Business Process Services,Consultant,1905.68,14
+E0324,India,Cloud Services,Consultant,2500.87,14
+E0325,Australia,Cloud Services,Senior Consultant,13273.04,8
+E0326,Malaysia,Digital Transformation,Analyst,2572.13,14
+E0327,Australia,Business Process Services,Consultant,7916.51,4
+E0328,India,Technology Consulting,Consultant,2015.2,11
+E0329,Malaysia,Technology Consulting,Manager,6650.03,6
+E0330,India,Technology Consulting,Consultant,2355.99,4
+E0331,Australia,Technology Consulting,Consultant,7332.69,4
+E0332,India,Digital Transformation,Manager,4118.82,7
+E0333,Malaysia,Business Process Services,Consultant,3164.29,6
+E0334,Philippines,Digital Transformation,Analyst,1976.26,4
+E0335,Singapore,Data & Analytics,Analyst,5143.87,6
+E0336,Malaysia,Data & Analytics,Analyst,2503.08,2
+E0337,Singapore,Data & Analytics,Analyst,5094.12,15
+E0338,Australia,Digital Transformation,Consultant,7449.13,6
+E0339,Singapore,Technology Consulting,Senior Consultant,9062.26,2
+E0340,Philippines,Technology Consulting,Senior Consultant,3005.67,9
+E0341,Singapore,Data & Analytics,Analyst,5294.65,14
+E0342,Philippines,Business Process Services,Consultant,2351.76,6
+E0343,Australia,Data & Analytics,Analyst,5888.83,13
+E0344,Malaysia,Cloud Services,Manager,5615.53,10
+E0345,Australia,Data & Analytics,Analyst,5476.97,12
+E0346,Australia,Business Process Services,Consultant,8210.77,5
+E0347,Philippines,Business Process Services,Analyst,1655.58,1
+E0348,India,Cloud Services,Consultant,1912.38,6
+E0349,Malaysia,Business Process Services,Consultant,3456.81,14
+E0350,Singapore,Data & Analytics,Senior Consultant,9075.72,12
+E0351,Malaysia,Data & Analytics,Analyst,2313.77,12
+E0352,Singapore,Cloud Services,Manager,12095.53,14
+E0353,Malaysia,Cloud Services,Consultant,3502.44,6
+E0354,Malaysia,Data & Analytics,Senior Consultant,4390.6,5
+E0355,India,Business Process Services,Senior Consultant,3436.94,14
+E0356,India,Business Process Services,Manager,4731.19,9
+E0357,Australia,Data & Analytics,Analyst,6289.56,5
+E0358,Australia,Business Process Services,Analyst,5877.03,5
+E0359,India,Cloud Services,Analyst,1772.66,14
+E0360,Malaysia,Business Process Services,Analyst,2369.69,1
+E0361,Philippines,Cloud Services,Consultant,2338.39,1
+E0362,Singapore,Cloud Services,Manager,12443.67,12
+E0363,Singapore,Digital Transformation,Manager,11674.66,1
+E0364,Singapore,Technology Consulting,Consultant,5728.29,3
+E0365,Malaysia,Cloud Services,Consultant,3118.26,15
+E0366,India,Technology Consulting,Senior Consultant,2830.03,7
+E0367,Australia,Business Process Services,Manager,14791.61,11
+E0368,Malaysia,Technology Consulting,Analyst,2440.99,8
+E0369,India,Technology Consulting,Consultant,2484.27,2
+E0370,Philippines,Technology Consulting,Senior Consultant,2995.82,3
+E0371,Australia,Technology Consulting,Analyst,6218.63,12
+E0372,India,Digital Transformation,Consultant,2172.11,2
+E0373,India,Technology Consulting,Manager,3578.41,9
+E0374,India,Business Process Services,Manager,3865.93,6
+E0375,Singapore,Cloud Services,Manager,10936.49,6
+E0376,Singapore,Digital Transformation,Senior Consultant,8624.24,15
+E0377,Philippines,Digital Transformation,Analyst,1678.27,10
+E0378,India,Technology Consulting,Analyst,1601.15,10
+E0379,India,Digital Transformation,Consultant,2219.17,6
+E0380,Australia,Cloud Services,Consultant,6802.38,6
+E0381,Malaysia,Technology Consulting,Consultant,2875.39,11
+E0382,Philippines,Data & Analytics,Consultant,2107.37,1
+E0383,Australia,Digital Transformation,Consultant,8119.22,4
+E0384,India,Business Process Services,Senior Consultant,3026.42,10
+E0385,India,Technology Consulting,Analyst,1673.96,10
+E0386,Philippines,Digital Transformation,Analyst,1649.78,2
+E0387,Australia,Digital Transformation,Analyst,5143.61,12
+E0388,Philippines,Digital Transformation,Analyst,2038.34,9
+E0389,Singapore,Digital Transformation,Senior Consultant,8317.49,4
+E0390,Philippines,Digital Transformation,Consultant,2131.34,12
+E0391,Malaysia,Data & Analytics,Analyst,2145.51,15
+E0392,Singapore,Technology Consulting,Senior Consultant,10785.81,7
+E0393,Malaysia,Cloud Services,Consultant,3312.95,5
+E0394,Malaysia,Business Process Services,Analyst,2479.41,5
+E0395,Singapore,Data & Analytics,Analyst,5586.8,9
+E0396,India,Cloud Services,Analyst,1446.28,1
+E0397,Australia,Digital Transformation,Consultant,9138.8,8
+E0398,India,Business Process Services,Analyst,1503.49,1
+E0399,India,Business Process Services,Analyst,1710.92,1
+E0400,India,Cloud Services,Analyst,1610.44,7
+E0401,India,Technology Consulting,Consultant,2123.41,12
+E0402,Philippines,Data & Analytics,Analyst,2032.87,14
+E0403,Australia,Cloud Services,Senior Consultant,10379.31,2
+E0404,Singapore,Data & Analytics,Analyst,5601.96,4
+E0405,Philippines,Business Process Services,Consultant,2312.97,7
+E0406,Philippines,Digital Transformation,Consultant,2507.12,9
+E0407,India,Business Process Services,Consultant,2508.82,15
+E0408,Australia,Cloud Services,Analyst,5203.68,11
+E0409,Singapore,Data & Analytics,Senior Consultant,10620.65,9
+E0410,Philippines,Technology Consulting,Senior Consultant,3550.8,1
+E0411,Malaysia,Data & Analytics,Analyst,2547.17,2
+E0412,Malaysia,Technology Consulting,Analyst,2147.41,3
+E0413,Singapore,Digital Transformation,Manager,12473.7,10
+E0414,Philippines,Cloud Services,Consultant,2524.93,5
+E0415,Singapore,Business Process Services,Analyst,4811.01,4
+E0416,India,Data & Analytics,Analyst,1479.22,11
+E0417,Singapore,Cloud Services,Consultant,6001.03,13
+E0418,Australia,Business Process Services,Senior Consultant,12833.29,7
+E0419,Singapore,Business Process Services,Consultant,5592.22,14
+E0420,Philippines,Data & Analytics,Manager,4845.72,12
+E0421,Malaysia,Business Process Services,Consultant,3679.41,11
+E0422,Singapore,Cloud Services,Analyst,4154.69,14
+E0423,Singapore,Technology Consulting,Consultant,5839.04,3
+E0424,Singapore,Digital Transformation,Consultant,6839.58,12
+E0425,Malaysia,Business Process Services,Analyst,2083.19,15
+E0426,Australia,Data & Analytics,Analyst,6161.62,15
+E0427,India,Technology Consulting,Consultant,2321.44,9
+E0428,Australia,Business Process Services,Senior Consultant,11906.75,12
+E0429,Singapore,Cloud Services,Analyst,4677.83,14
+E0430,Australia,Business Process Services,Consultant,8473.48,13
+E0431,Philippines,Technology Consulting,Consultant,2467.89,14
+E0432,Australia,Data & Analytics,Consultant,7298.33,13
+E0433,Malaysia,Technology Consulting,Senior Consultant,4727.88,6
+E0434,Australia,Business Process Services,Senior Consultant,12929.04,11
+E0435,Singapore,Data & Analytics,Senior Consultant,9896.72,7
+E0436,India,Data & Analytics,Analyst,1636.04,13
+E0437,Singapore,Cloud Services,Consultant,6152.09,13
+E0438,India,Cloud Services,Consultant,1926.68,15
+E0439,Australia,Digital Transformation,Analyst,5540.33,9
+E0440,Malaysia,Technology Consulting,Analyst,2048.05,8
+E0441,Philippines,Business Process Services,Analyst,2062.78,3
+E0442,Singapore,Technology Consulting,Consultant,5958.84,10
+E0443,Australia,Technology Consulting,Consultant,8755.7,9
+E0444,Singapore,Business Process Services,Analyst,4390.39,8
+E0445,India,Data & Analytics,Senior Consultant,2982.91,11
+E0446,Australia,Digital Transformation,Manager,14827.34,13
+E0447,Philippines,Cloud Services,Analyst,1705.18,3
+E0448,Malaysia,Cloud Services,Manager,6624.19,7
+E0449,Singapore,Cloud Services,Analyst,5544.38,11
+E0450,Malaysia,Technology Consulting,Manager,6764.54,13
+E0451,Singapore,Digital Transformation,Manager,11066.51,12
+E0452,Philippines,Digital Transformation,Analyst,1949.41,12
+E0453,Australia,Technology Consulting,Senior Consultant,10374.86,13
+E0454,Singapore,Data & Analytics,Manager,13881.58,15
+E0455,Singapore,Digital Transformation,Manager,12416.24,10
+E0456,Singapore,Data & Analytics,Manager,11743.79,4
+E0457,Philippines,Digital Transformation,Consultant,2153.06,9
+E0458,India,Digital Transformation,Analyst,1408.35,11
+E0459,Australia,Data & Analytics,Senior Consultant,10722.86,2
+E0460,Malaysia,Technology Consulting,Consultant,3597.46,12
+E0461,Malaysia,Business Process Services,Consultant,3485.37,9
+E0462,Singapore,Business Process Services,Consultant,7416.1,15
+E0463,Philippines,Data & Analytics,Consultant,2112.55,4
+E0464,India,Data & Analytics,Analyst,1695.63,14
+E0465,Malaysia,Data & Analytics,Senior Consultant,4301.95,7
+E0466,Malaysia,Technology Consulting,Analyst,2430.92,9
+E0467,Malaysia,Business Process Services,Senior Consultant,4390.07,10
+E0468,Philippines,Cloud Services,Senior Consultant,3253.94,9
+E0469,Singapore,Technology Consulting,Consultant,6644.0,14
+E0470,India,Business Process Services,Consultant,1990.99,3
+E0471,India,Digital Transformation,Analyst,1634.72,11
+E0472,India,Technology Consulting,Manager,4369.12,15
+E0473,Singapore,Data & Analytics,Senior Consultant,8373.68,4
+E0474,Singapore,Business Process Services,Consultant,7339.66,4
+E0475,India,Technology Consulting,Analyst,1652.83,8
+E0476,India,Data & Analytics,Analyst,1808.17,11
+E0477,India,Data & Analytics,Consultant,2301.58,15
+E0478,Malaysia,Technology Consulting,Manager,6463.04,12
+E0479,Malaysia,Technology Consulting,Senior Consultant,4940.85,12
+E0480,India,Technology Consulting,Analyst,1835.67,7
+E0481,India,Cloud Services,Senior Consultant,3298.72,10
+E0482,India,Digital Transformation,Consultant,2053.62,4
+E0483,Malaysia,Technology Consulting,Senior Consultant,4082.52,7
+E0484,India,Business Process Services,Analyst,1702.59,3
+E0485,Singapore,Business Process Services,Consultant,5654.39,1
+E0486,India,Business Process Services,Manager,3855.58,13
+E0487,India,Business Process Services,Analyst,1432.55,13
+E0488,India,Technology Consulting,Consultant,2232.27,8
+E0489,Malaysia,Data & Analytics,Manager,5460.46,1
+E0490,Malaysia,Business Process Services,Analyst,2479.49,2
+E0491,Australia,Business Process Services,Analyst,6523.56,2
+E0492,Malaysia,Business Process Services,Consultant,3509.01,11
+E0493,Malaysia,Digital Transformation,Analyst,2262.87,4
+E0494,India,Cloud Services,Analyst,1674.23,4
+E0495,Australia,Data & Analytics,Consultant,8151.23,13
+E0496,India,Business Process Services,Senior Consultant,3164.05,14
+E0497,India,Digital Transformation,Analyst,1726.78,12
+E0498,Malaysia,Digital Transformation,Analyst,2191.26,5
+E0499,India,Technology Consulting,Senior Consultant,3648.64,9
+E0500,India,Digital Transformation,Consultant,1934.73,4
+E0501,Australia,Cloud Services,Senior Consultant,12745.69,13
+E0502,Philippines,Technology Consulting,Consultant,2467.75,2
+E0503,Philippines,Cloud Services,Manager,4210.96,12
+E0504,India,Technology Consulting,Consultant,2362.15,8
+E0505,India,Technology Consulting,Analyst,1444.32,12
+E0506,Australia,Technology Consulting,Senior Consultant,12554.97,7
+E0507,India,Data & Analytics,Consultant,2259.39,3
+E0508,Australia,Cloud Services,Analyst,5299.35,12
+E0509,India,Data & Analytics,Analyst,1441.86,10
+E0510,Singapore,Technology Consulting,Consultant,6989.13,7
+E0511,Singapore,Technology Consulting,Analyst,4572.17,6
+E0512,Australia,Digital Transformation,Analyst,6700.74,6
+E0513,Singapore,Digital Transformation,Analyst,5258.28,8
+E0514,India,Cloud Services,Consultant,2330.81,4
+E0515,India,Technology Consulting,Consultant,2053.88,5
+E0516,Singapore,Digital Transformation,Consultant,6907.44,5
+E0517,India,Cloud Services,Analyst,1871.83,1
+E0518,Australia,Data & Analytics,Analyst,5264.81,14
+E0519,Singapore,Technology Consulting,Consultant,6161.02,4
+E0520,Australia,Digital Transformation,Consultant,7363.21,3
+E0521,Philippines,Data & Analytics,Consultant,2323.14,3
+E0522,India,Technology Consulting,Analyst,1769.95,15
+E0523,Singapore,Business Process Services,Analyst,4837.33,8
+E0524,Malaysia,Data & Analytics,Analyst,2450.93,5
+E0525,Singapore,Technology Consulting,Consultant,6137.6,7
+E0526,India,Business Process Services,Consultant,1963.25,2
+E0527,Philippines,Data & Analytics,Senior Consultant,3236.68,5
+E0528,Philippines,Digital Transformation,Consultant,2658.97,4
+E0529,Australia,Technology Consulting,Consultant,8245.8,13
+E0530,India,Data & Analytics,Consultant,2119.47,1
+E0531,Malaysia,Digital Transformation,Analyst,2608.73,7
+E0532,Australia,Digital Transformation,Consultant,6954.7,12
+E0533,India,Digital Transformation,Analyst,1528.18,13
+E0534,Malaysia,Technology Consulting,Consultant,2940.9,8
+E0535,Singapore,Digital Transformation,Analyst,5584.85,4
+E0536,India,Digital Transformation,Senior Consultant,3387.24,6
+E0537,India,Business Process Services,Manager,4327.7,4
+E0538,Singapore,Data & Analytics,Analyst,4151.04,10
+E0539,Singapore,Data & Analytics,Consultant,5884.4,5
+E0540,Australia,Data & Analytics,Senior Consultant,12071.68,10
+E0541,Philippines,Business Process Services,Analyst,1735.05,10
+E0542,Malaysia,Digital Transformation,Senior Consultant,5230.6,15
+E0543,Australia,Digital Transformation,Consultant,8635.34,6
+E0544,Philippines,Business Process Services,Manager,4488.02,15
+E0545,Singapore,Digital Transformation,Manager,13274.45,7
+E0546,India,Business Process Services,Analyst,1885.33,11
+E0547,India,Cloud Services,Consultant,2174.25,10
+E0548,Singapore,Data & Analytics,Consultant,6777.93,13
+E0549,Australia,Data & Analytics,Analyst,6753.6,8
+E0550,India,Technology Consulting,Analyst,1525.59,12
+E0551,India,Cloud Services,Manager,4664.74,6
+E0552,Singapore,Business Process Services,Analyst,4286.41,8
+E0553,Singapore,Business Process Services,Consultant,6789.47,8
+E0554,Philippines,Technology Consulting,Senior Consultant,3775.28,11
+E0555,Singapore,Digital Transformation,Analyst,5042.61,10
+E0556,India,Technology Consulting,Consultant,2197.05,2
+E0557,India,Cloud Services,Manager,4327.15,13
+E0558,India,Digital Transformation,Consultant,1970.1,12
+E0559,Malaysia,Technology Consulting,Analyst,2195.21,2
+E0560,India,Data & Analytics,Analyst,1536.1,15
+E0561,Singapore,Data & Analytics,Manager,12712.27,10
+E0562,India,Business Process Services,Analyst,1621.24,2
+E0563,Australia,Cloud Services,Consultant,7386.74,8
+E0564,Malaysia,Data & Analytics,Analyst,2675.62,13
+E0565,Malaysia,Data & Analytics,Consultant,3078.96,5
+E0566,Malaysia,Data & Analytics,Manager,5981.56,14
+E0567,Australia,Digital Transformation,Consultant,7783.28,7
+E0568,Singapore,Cloud Services,Manager,11171.6,4
+E0569,India,Business Process Services,Analyst,1764.66,6
+E0570,India,Digital Transformation,Consultant,2165.98,8
+E0571,India,Digital Transformation,Senior Consultant,2727.06,11
+E0572,Australia,Digital Transformation,Consultant,9113.63,14
+E0573,India,Cloud Services,Analyst,1806.3,3
+E0574,Australia,Business Process Services,Senior Consultant,12377.99,15
+E0575,Philippines,Cloud Services,Consultant,2665.75,8
+E0576,India,Business Process Services,Consultant,2468.49,2
+E0577,Philippines,Business Process Services,Manager,4337.69,14
+E0578,Malaysia,Data & Analytics,Analyst,2479.89,6
+E0579,Philippines,Digital Transformation,Analyst,1858.76,10
+E0580,India,Data & Analytics,Analyst,1534.81,11
+E0581,India,Business Process Services,Consultant,2016.49,1
+E0582,India,Data & Analytics,Analyst,1458.88,4
+E0583,Singapore,Business Process Services,Consultant,6810.66,11
+E0584,India,Cloud Services,Analyst,1789.05,5
+E0585,Philippines,Business Process Services,Consultant,2587.89,1
+E0586,Malaysia,Data & Analytics,Analyst,2267.72,1
+E0587,Singapore,Business Process Services,Consultant,5925.26,13
+E0588,India,Business Process Services,Analyst,1627.04,3
+E0589,Singapore,Digital Transformation,Senior Consultant,9557.37,2
+E0590,Singapore,Business Process Services,Consultant,7317.22,9
+E0591,Philippines,Technology Consulting,Consultant,2669.87,2
+E0592,India,Business Process Services,Senior Consultant,3588.17,10
+E0593,India,Data & Analytics,Consultant,2431.17,9
+E0594,Malaysia,Technology Consulting,Analyst,2734.5,10
+E0595,Singapore,Business Process Services,Manager,12222.18,8
+E0596,India,Technology Consulting,Analyst,1426.0,12
+E0597,Australia,Data & Analytics,Analyst,5250.41,10
+E0598,Malaysia,Cloud Services,Consultant,3094.67,7
+E0599,Philippines,Digital Transformation,Analyst,1669.15,1
+E0600,Malaysia,Business Process Services,Analyst,2162.36,5
+E0601,India,Digital Transformation,Senior Consultant,3623.72,2
+E0602,Australia,Business Process Services,Analyst,5451.76,1
+E0603,Philippines,Cloud Services,Senior Consultant,3959.59,5
+E0604,Australia,Data & Analytics,Manager,16389.43,4
+E0605,Philippines,Cloud Services,Consultant,2501.48,2
+E0606,Australia,Cloud Services,Senior Consultant,12212.55,5
+E0607,Philippines,Data & Analytics,Senior Consultant,3304.06,8
+E0608,Singapore,Business Process Services,Manager,12892.51,3
+E0609,Australia,Data & Analytics,Analyst,5436.05,5
+E0610,India,Digital Transformation,Analyst,1866.66,1
+E0611,Malaysia,Digital Transformation,Consultant,3009.72,1
+E0612,Malaysia,Digital Transformation,Consultant,2964.98,3
+E0613,Philippines,Technology Consulting,Analyst,1914.03,7
+E0614,Philippines,Data & Analytics,Consultant,2512.64,10
+E0615,India,Technology Consulting,Analyst,1625.89,12
+E0616,Australia,Cloud Services,Manager,15803.95,10
+E0617,Australia,Digital Transformation,Analyst,5387.09,10
+E0618,India,Technology Consulting,Analyst,1735.8,15
+E0619,Singapore,Cloud Services,Analyst,4539.52,4
+E0620,Singapore,Digital Transformation,Analyst,4542.77,12
+E0621,Australia,Digital Transformation,Analyst,5391.92,15
+E0622,India,Business Process Services,Analyst,1567.03,9
+E0623,Philippines,Technology Consulting,Analyst,1708.88,13
+E0624,India,Digital Transformation,Analyst,1627.32,3
+E0625,Philippines,Digital Transformation,Consultant,2177.1,14
+E0626,India,Data & Analytics,Consultant,1997.38,9
+E0627,Australia,Digital Transformation,Analyst,6075.13,4
+E0628,Singapore,Technology Consulting,Analyst,4332.23,1
+E0629,Malaysia,Cloud Services,Analyst,2536.01,11
+E0630,Australia,Technology Consulting,Analyst,6799.1,7
+E0631,Philippines,Digital Transformation,Analyst,1760.47,5
+E0632,Australia,Cloud Services,Senior Consultant,12995.85,6
+E0633,Singapore,Digital Transformation,Manager,10861.76,15
+E0634,India,Data & Analytics,Manager,3606.87,7
+E0635,Singapore,Technology Consulting,Consultant,6931.67,2
+E0636,Singapore,Technology Consulting,Consultant,7008.99,5
+E0637,Malaysia,Business Process Services,Analyst,2647.0,3
+E0638,Australia,Cloud Services,Senior Consultant,10057.73,11
+E0639,Australia,Technology Consulting,Senior Consultant,12563.64,13
+E0640,Philippines,Digital Transformation,Senior Consultant,3351.11,13
+E0641,Australia,Business Process Services,Senior Consultant,10915.61,10
+E0642,Australia,Data & Analytics,Consultant,7215.26,12
+E0643,Singapore,Business Process Services,Senior Consultant,10827.48,7
+E0644,India,Data & Analytics,Senior Consultant,2772.43,10
+E0645,Malaysia,Data & Analytics,Analyst,2635.45,2
+E0646,Philippines,Technology Consulting,Manager,4750.83,9
+E0647,Singapore,Data & Analytics,Analyst,5218.81,9
+E0648,India,Cloud Services,Manager,4445.49,1
+E0649,Malaysia,Digital Transformation,Senior Consultant,5138.94,9
+E0650,Singapore,Business Process Services,Analyst,4412.55,11
+E0651,India,Digital Transformation,Consultant,1870.54,6
+E0652,Philippines,Digital Transformation,Analyst,1853.21,9
+E0653,Malaysia,Digital Transformation,Senior Consultant,4436.57,5
+E0654,India,Business Process Services,Senior Consultant,2829.96,5
+E0655,Philippines,Digital Transformation,Consultant,2174.02,2
+E0656,India,Data & Analytics,Senior Consultant,3028.98,5
+E0657,Philippines,Technology Consulting,Analyst,1567.93,13
+E0658,India,Business Process Services,Analyst,1430.67,15
+E0659,Malaysia,Cloud Services,Consultant,3599.39,10
+E0660,India,Technology Consulting,Analyst,1556.99,10
+E0661,India,Data & Analytics,Consultant,2518.27,10
+E0662,Philippines,Cloud Services,Analyst,2050.76,8
+E0663,Singapore,Technology Consulting,Consultant,5803.01,7
+E0664,Singapore,Data & Analytics,Consultant,6919.1,10
+E0665,India,Business Process Services,Senior Consultant,3286.47,12
+E0666,Australia,Data & Analytics,Analyst,6343.16,7
+E0667,Australia,Business Process Services,Senior Consultant,10194.74,9
+E0668,Philippines,Digital Transformation,Consultant,2175.76,8
+E0669,India,Technology Consulting,Analyst,1440.44,5
+E0670,India,Digital Transformation,Consultant,2268.73,5
+E0671,Singapore,Cloud Services,Consultant,7448.85,2
+E0672,Malaysia,Digital Transformation,Analyst,2523.83,7
+E0673,Philippines,Digital Transformation,Consultant,2551.75,11
+E0674,Australia,Technology Consulting,Analyst,6872.25,11
+E0675,Malaysia,Digital Transformation,Consultant,3370.89,15
+E0676,India,Data & Analytics,Consultant,1896.52,1
+E0677,Philippines,Digital Transformation,Consultant,2664.24,12
+E0678,India,Digital Transformation,Senior Consultant,3060.5,12
+E0679,Singapore,Data & Analytics,Analyst,4150.13,7
+E0680,India,Business Process Services,Manager,4189.07,5
+E0681,Singapore,Technology Consulting,Senior Consultant,10660.66,6
+E0682,India,Technology Consulting,Manager,3875.69,11
+E0683,Singapore,Business Process Services,Senior Consultant,9401.0,13
+E0684,India,Digital Transformation,Analyst,1488.52,10
+E0685,Malaysia,Data & Analytics,Consultant,2775.38,8
+E0686,India,Data & Analytics,Analyst,1442.37,10
+E0687,India,Business Process Services,Senior Consultant,3407.25,2
+E0688,Philippines,Data & Analytics,Consultant,2662.13,10
+E0689,Australia,Cloud Services,Analyst,5357.94,1
+E0690,India,Digital Transformation,Manager,3914.55,15
+E0691,India,Cloud Services,Analyst,1499.04,14
+E0692,Philippines,Cloud Services,Consultant,2059.34,8
+E0693,India,Digital Transformation,Senior Consultant,3241.13,6
+E0694,India,Data & Analytics,Analyst,1748.96,11
+E0695,Philippines,Digital Transformation,Consultant,2506.47,10
+E0696,India,Business Process Services,Senior Consultant,3082.87,11
+E0697,Australia,Technology Consulting,Analyst,6099.02,8
+E0698,Malaysia,Data & Analytics,Consultant,2810.34,4
+E0699,Malaysia,Technology Consulting,Analyst,2151.1,2
+E0700,India,Technology Consulting,Consultant,2484.98,5
+E0701,India,Digital Transformation,Analyst,1779.45,8
+E0702,India,Cloud Services,Manager,4710.11,7
+E0703,Singapore,Business Process Services,Senior Consultant,10603.16,8
+E0704,Philippines,Digital Transformation,Analyst,1880.67,5
+E0705,India,Technology Consulting,Analyst,1861.98,15
+E0706,Malaysia,Business Process Services,Consultant,3120.04,6
+E0707,Australia,Cloud Services,Senior Consultant,9872.58,13
+E0708,Australia,Business Process Services,Consultant,6950.17,6
+E0709,India,Cloud Services,Analyst,1456.7,7
+E0710,India,Digital Transformation,Analyst,1449.7,10
+E0711,Philippines,Technology Consulting,Manager,4357.13,4
+E0712,Malaysia,Technology Consulting,Consultant,3393.22,4
+E0713,Australia,Digital Transformation,Senior Consultant,12611.46,6
+E0714,Philippines,Data & Analytics,Consultant,2464.95,13
+E0715,Australia,Data & Analytics,Manager,13587.75,3
+E0716,Singapore,Data & Analytics,Analyst,5237.56,7
+E0717,Malaysia,Data & Analytics,Analyst,2295.46,11
+E0718,Singapore,Cloud Services,Manager,10545.64,11
+E0719,Malaysia,Data & Analytics,Manager,5679.79,7
+E0720,Philippines,Technology Consulting,Analyst,1708.52,2
+E0721,India,Cloud Services,Consultant,2051.0,1
+E0722,India,Cloud Services,Consultant,2405.83,8
+E0723,Singapore,Technology Consulting,Consultant,7006.86,13
+E0724,Philippines,Business Process Services,Analyst,1905.6,1
+E0725,Singapore,Cloud Services,Senior Consultant,8404.29,14
+E0726,Singapore,Cloud Services,Analyst,5325.21,11
+E0727,India,Technology Consulting,Senior Consultant,3359.56,1
+E0728,Singapore,Technology Consulting,Analyst,4428.7,6
+E0729,India,Data & Analytics,Analyst,1723.31,4
+E0730,India,Data & Analytics,Consultant,2189.12,15
+E0731,India,Digital Transformation,Analyst,1619.98,9
+E0732,Singapore,Data & Analytics,Consultant,5743.64,5
+E0733,Singapore,Digital Transformation,Analyst,4901.77,5
+E0734,India,Business Process Services,Manager,3678.31,9
+E0735,Singapore,Data & Analytics,Senior Consultant,8475.68,1
+E0736,Malaysia,Technology Consulting,Senior Consultant,4128.5,4
+E0737,India,Data & Analytics,Analyst,1874.78,3
+E0738,India,Technology Consulting,Analyst,1543.51,10
+E0739,India,Data & Analytics,Consultant,2104.43,11
+E0740,India,Business Process Services,Consultant,2082.57,8
+E0741,Singapore,Technology Consulting,Analyst,5457.44,3
+E0742,Singapore,Technology Consulting,Analyst,4967.09,6
+E0743,Philippines,Data & Analytics,Consultant,2701.8,13
+E0744,Singapore,Digital Transformation,Analyst,4582.39,4
+E0745,India,Technology Consulting,Consultant,1945.79,3
+E0746,India,Data & Analytics,Analyst,1677.83,2
+E0747,India,Business Process Services,Analyst,1573.54,13
+E0748,India,Digital Transformation,Consultant,2399.26,2
+E0749,Australia,Data & Analytics,Consultant,8910.62,9
+E0750,Australia,Digital Transformation,Analyst,5950.63,15
+E0751,India,Business Process Services,Consultant,2511.1,10
+E0752,India,Technology Consulting,Senior Consultant,3240.73,7
+E0753,India,Data & Analytics,Consultant,2048.81,4
+E0754,India,Cloud Services,Consultant,2192.72,1
+E0755,Malaysia,Digital Transformation,Manager,5236.05,3
+E0756,India,Digital Transformation,Consultant,2400.64,15
+E0757,India,Digital Transformation,Manager,3680.2,3
+E0758,Philippines,Cloud Services,Senior Consultant,3280.33,1
+E0759,Singapore,Business Process Services,Analyst,4970.53,13
+E0760,India,Data & Analytics,Consultant,1898.36,7
+E0761,Australia,Technology Consulting,Consultant,6990.36,6
+E0762,Singapore,Data & Analytics,Manager,13076.61,11
+E0763,Singapore,Business Process Services,Consultant,5664.97,8
+E0764,Singapore,Technology Consulting,Analyst,4841.48,14
+E0765,Philippines,Business Process Services,Consultant,2283.86,8
+E0766,Singapore,Data & Analytics,Analyst,4477.32,11
+E0767,Singapore,Business Process Services,Senior Consultant,8545.02,14
+E0768,Singapore,Digital Transformation,Consultant,7013.65,7
+E0769,Singapore,Data & Analytics,Senior Consultant,10701.74,5
+E0770,Malaysia,Digital Transformation,Senior Consultant,4139.13,15
+E0771,India,Cloud Services,Consultant,2503.39,4
+E0772,Malaysia,Technology Consulting,Consultant,3290.97,1
+E0773,Malaysia,Business Process Services,Senior Consultant,4837.19,9
+E0774,Australia,Cloud Services,Senior Consultant,12330.54,15
+E0775,Singapore,Data & Analytics,Senior Consultant,10002.15,2
+E0776,Philippines,Business Process Services,Analyst,1972.7,13
+E0777,Malaysia,Data & Analytics,Consultant,3184.13,13
+E0778,Singapore,Digital Transformation,Analyst,4923.79,14
+E0779,Australia,Business Process Services,Senior Consultant,10986.92,7
+E0780,Philippines,Technology Consulting,Consultant,2115.79,4
+E0781,India,Business Process Services,Consultant,2308.66,8
+E0782,Philippines,Digital Transformation,Analyst,1548.15,3
+E0783,India,Cloud Services,Analyst,1538.94,13
+E0784,Malaysia,Digital Transformation,Senior Consultant,4075.17,10
+E0785,Philippines,Digital Transformation,Analyst,1632.99,8
+E0786,India,Technology Consulting,Analyst,1718.67,8
+E0787,Australia,Business Process Services,Senior Consultant,12047.1,11
+E0788,India,Technology Consulting,Senior Consultant,3114.45,8
+E0789,Australia,Technology Consulting,Analyst,5262.31,13
+E0790,Malaysia,Digital Transformation,Analyst,2352.03,14
+E0791,India,Digital Transformation,Manager,3995.34,15
+E0792,India,Technology Consulting,Senior Consultant,3400.98,10
+E0793,India,Cloud Services,Consultant,2252.16,12
+E0794,Singapore,Data & Analytics,Analyst,4862.66,5
+E0795,Singapore,Technology Consulting,Analyst,4855.96,1
+E0796,India,Digital Transformation,Analyst,1880.82,7
+E0797,Singapore,Digital Transformation,Senior Consultant,10149.67,14
+E0798,Singapore,Data & Analytics,Analyst,4870.58,3
+E0799,Australia,Cloud Services,Analyst,5962.6,9
+E0800,Australia,Business Process Services,Senior Consultant,9952.15,3
+E0801,Australia,Cloud Services,Manager,17217.84,7
+E0802,India,Data & Analytics,Senior Consultant,3016.95,3
+E0803,Philippines,Digital Transformation,Consultant,2224.28,12
+E0804,Malaysia,Technology Consulting,Consultant,3679.43,13
+E0805,Singapore,Technology Consulting,Consultant,6926.44,12
+E0806,Singapore,Digital Transformation,Analyst,4213.02,11
+E0807,Malaysia,Business Process Services,Consultant,2779.41,4
+E0808,Singapore,Business Process Services,Consultant,5574.73,8
+E0809,India,Cloud Services,Consultant,2265.75,2
+E0810,Philippines,Technology Consulting,Senior Consultant,3032.71,6
+E0811,Singapore,Data & Analytics,Manager,13955.7,8
+E0812,Singapore,Business Process Services,Analyst,5513.98,11
+E0813,Philippines,Technology Consulting,Consultant,2433.16,2
+E0814,Malaysia,Digital Transformation,Analyst,2483.98,13
+E0815,Singapore,Technology Consulting,Consultant,6094.19,7
+E0816,Philippines,Technology Consulting,Analyst,1564.55,14
+E0817,Philippines,Cloud Services,Analyst,1928.23,8
+E0818,India,Digital Transformation,Senior Consultant,2808.91,9
+E0819,Malaysia,Technology Consulting,Consultant,2802.14,11
+E0820,India,Cloud Services,Manager,3943.27,13
+E0821,Singapore,Data & Analytics,Analyst,4161.98,3
+E0822,Malaysia,Digital Transformation,Analyst,2352.51,8
+E0823,India,Technology Consulting,Consultant,2337.07,1
+E0824,Malaysia,Digital Transformation,Analyst,2616.97,8
+E0825,Australia,Cloud Services,Analyst,6187.75,13
+E0826,Singapore,Digital Transformation,Manager,13635.17,13
+E0827,Malaysia,Business Process Services,Analyst,2332.68,5
+E0828,India,Digital Transformation,Analyst,1822.64,6
+E0829,Philippines,Cloud Services,Consultant,2404.66,9
+E0830,India,Technology Consulting,Consultant,2017.2,6
+E0831,Malaysia,Digital Transformation,Consultant,3626.38,3
+E0832,Malaysia,Cloud Services,Consultant,2983.97,5
+E0833,India,Business Process Services,Senior Consultant,2736.57,7
+E0834,Malaysia,Data & Analytics,Analyst,2214.73,8
+E0835,Australia,Business Process Services,Consultant,7680.05,14
+E0836,Malaysia,Data & Analytics,Consultant,3057.3,9
+E0837,Australia,Digital Transformation,Senior Consultant,11685.84,6
+E0838,Philippines,Digital Transformation,Consultant,2675.85,10
+E0839,India,Business Process Services,Consultant,2062.94,12
+E0840,India,Digital Transformation,Analyst,1660.28,7
+E0841,Singapore,Data & Analytics,Analyst,4641.2,8
+E0842,Australia,Cloud Services,Analyst,6579.19,4
+E0843,India,Cloud Services,Senior Consultant,2862.32,13
+E0844,India,Data & Analytics,Analyst,1453.74,14
+E0845,Singapore,Data & Analytics,Senior Consultant,9433.47,3
+E0846,Philippines,Data & Analytics,Analyst,1892.82,6
+E0847,India,Digital Transformation,Senior Consultant,3472.82,5
+E0848,Malaysia,Business Process Services,Senior Consultant,4764.76,14
+E0849,Singapore,Business Process Services,Analyst,5275.51,1
+E0850,Philippines,Business Process Services,Analyst,1742.06,4
+E0851,Singapore,Technology Consulting,Analyst,4191.82,5
+E0852,Singapore,Business Process Services,Senior Consultant,8339.52,9
+E0853,Philippines,Technology Consulting,Analyst,1550.91,4
+E0854,Philippines,Technology Consulting,Consultant,2276.84,9
+E0855,India,Cloud Services,Consultant,2197.02,12
+E0856,India,Technology Consulting,Senior Consultant,3052.5,13
+E0857,Australia,Data & Analytics,Consultant,8145.44,2
+E0858,Philippines,Cloud Services,Consultant,2386.04,3
+E0859,India,Cloud Services,Manager,4403.14,2
+E0860,India,Data & Analytics,Analyst,1732.65,14
+E0861,Australia,Technology Consulting,Senior Consultant,10966.86,10
+E0862,Australia,Digital Transformation,Analyst,5723.19,8
+E0863,Australia,Digital Transformation,Consultant,8204.35,12
+E0864,Malaysia,Cloud Services,Senior Consultant,4774.23,9
+E0865,Singapore,Technology Consulting,Consultant,6138.66,4
+E0866,Philippines,Technology Consulting,Consultant,2277.83,8
+E0867,Philippines,Business Process Services,Analyst,1904.78,11
+E0868,Australia,Technology Consulting,Consultant,8353.79,1
+E0869,Singapore,Digital Transformation,Consultant,5788.35,10
+E0870,India,Business Process Services,Consultant,2161.09,8
+E0871,Australia,Business Process Services,Consultant,8942.49,2
+E0872,Singapore,Digital Transformation,Analyst,4196.85,4
+E0873,Philippines,Digital Transformation,Analyst,1991.79,7
+E0874,India,Business Process Services,Analyst,1483.27,6
+E0875,Australia,Business Process Services,Consultant,8017.4,5
+E0876,Philippines,Data & Analytics,Analyst,1759.14,10
+E0877,India,Cloud Services,Senior Consultant,2721.19,7
+E0878,India,Digital Transformation,Consultant,2474.16,8
+E0879,Malaysia,Digital Transformation,Analyst,2367.55,12
+E0880,Malaysia,Digital Transformation,Consultant,3636.1,2
+E0881,India,Technology Consulting,Senior Consultant,2985.91,6
+E0882,Malaysia,Business Process Services,Analyst,2663.72,2
+E0883,Philippines,Data & Analytics,Analyst,2028.09,14
+E0884,India,Technology Consulting,Analyst,1678.13,3
+E0885,Singapore,Business Process Services,Analyst,4440.17,13
+E0886,India,Technology Consulting,Senior Consultant,3367.28,3
+E0887,India,Digital Transformation,Manager,4241.42,5
+E0888,Singapore,Technology Consulting,Analyst,5525.12,10
+E0889,Singapore,Technology Consulting,Senior Consultant,9253.29,13
+E0890,Malaysia,Technology Consulting,Analyst,2233.33,3
+E0891,India,Technology Consulting,Consultant,1961.27,4
+E0892,Philippines,Data & Analytics,Senior Consultant,3687.37,14
+E0893,India,Business Process Services,Consultant,2512.91,5
+E0894,Singapore,Digital Transformation,Analyst,4185.2,4
+E0895,Australia,Business Process Services,Consultant,8577.07,12
+E0896,Philippines,Data & Analytics,Manager,5144.04,2
+E0897,India,Cloud Services,Analyst,1439.52,14
+E0898,India,Cloud Services,Analyst,1457.03,14
+E0899,Singapore,Cloud Services,Analyst,5155.74,13
+E0900,India,Business Process Services,Consultant,2297.66,5
+E0901,India,Data & Analytics,Consultant,1915.43,2
+E0902,India,Digital Transformation,Senior Consultant,3510.04,7
+E0903,Singapore,Digital Transformation,Senior Consultant,9491.23,6
+E0904,India,Cloud Services,Senior Consultant,3579.69,15
+E0905,Philippines,Cloud Services,Senior Consultant,3874.62,10
+E0906,Malaysia,Digital Transformation,Analyst,2625.01,15
+E0907,India,Cloud Services,Consultant,2210.49,12
+E0908,Singapore,Digital Transformation,Analyst,4511.88,11
+E0909,India,Technology Consulting,Analyst,1652.96,2
+E0910,India,Business Process Services,Manager,3679.42,2
+E0911,Australia,Technology Consulting,Consultant,8381.23,1
+E0912,Philippines,Technology Consulting,Manager,4059.28,9
+E0913,Philippines,Data & Analytics,Consultant,2408.04,4
+E0914,Philippines,Business Process Services,Consultant,2079.16,15
+E0915,Philippines,Data & Analytics,Consultant,2255.65,2
+E0916,Philippines,Data & Analytics,Analyst,1655.32,15
+E0917,Singapore,Cloud Services,Analyst,5050.55,11
+E0918,Singapore,Digital Transformation,Consultant,7059.23,2
+E0919,India,Digital Transformation,Analyst,1430.86,1
+E0920,Malaysia,Business Process Services,Manager,6718.92,6
+E0921,Singapore,Business Process Services,Analyst,5402.62,6
+E0922,Australia,Cloud Services,Analyst,5716.08,5
+E0923,Malaysia,Technology Consulting,Senior Consultant,4861.33,8
+E0924,India,Data & Analytics,Analyst,1601.79,2
+E0925,Singapore,Data & Analytics,Manager,11068.78,2
+E0926,India,Technology Consulting,Senior Consultant,3217.43,11
+E0927,Singapore,Cloud Services,Analyst,4270.05,15
+E0928,Philippines,Business Process Services,Consultant,2672.5,5
+E0929,Malaysia,Technology Consulting,Consultant,3607.32,14
+E0930,Australia,Cloud Services,Senior Consultant,12719.21,6
+E0931,India,Technology Consulting,Senior Consultant,3249.84,6
+E0932,India,Cloud Services,Senior Consultant,3245.12,2
+E0933,India,Technology Consulting,Consultant,2519.84,7
+E0934,Australia,Data & Analytics,Analyst,5546.22,8
+E0935,Australia,Digital Transformation,Consultant,6982.28,10
+E0936,India,Business Process Services,Manager,4257.67,3
+E0937,Philippines,Cloud Services,Consultant,2276.73,3
+E0938,Singapore,Cloud Services,Consultant,6153.56,7
+E0939,Philippines,Digital Transformation,Consultant,2045.1,2
+E0940,Singapore,Technology Consulting,Senior Consultant,9697.12,3
+E0941,India,Cloud Services,Manager,3884.1,10
+E0942,Australia,Digital Transformation,Analyst,5438.15,15
+E0943,Singapore,Cloud Services,Analyst,4202.88,9
+E0944,India,Technology Consulting,Consultant,2110.48,3
+E0945,India,Digital Transformation,Consultant,2450.12,15
+E0946,India,Technology Consulting,Consultant,2092.2,8
+E0947,Australia,Data & Analytics,Analyst,6322.33,11
+E0948,Philippines,Data & Analytics,Consultant,2584.71,3
+E0949,Philippines,Data & Analytics,Consultant,2276.23,9
+E0950,India,Data & Analytics,Consultant,2412.28,2
+E0951,India,Technology Consulting,Consultant,2326.64,10
+E0952,India,Data & Analytics,Senior Consultant,3246.69,4
+E0953,India,Digital Transformation,Consultant,1870.66,14
+E0954,Singapore,Data & Analytics,Senior Consultant,8110.47,1
+E0955,Philippines,Business Process Services,Consultant,2753.42,10
+E0956,Philippines,Digital Transformation,Consultant,2603.24,3
+E0957,Australia,Technology Consulting,Consultant,9050.16,11
+E0958,India,Data & Analytics,Analyst,1849.14,8
+E0959,India,Data & Analytics,Analyst,1412.62,15
+E0960,India,Data & Analytics,Consultant,2392.62,10
+E0961,India,Digital Transformation,Senior Consultant,3143.25,6
+E0962,India,Data & Analytics,Consultant,2391.11,2
+E0963,Singapore,Digital Transformation,Analyst,4153.57,9
+E0964,Singapore,Technology Consulting,Consultant,6086.99,7
+E0965,Philippines,Cloud Services,Analyst,1935.71,1
+E0966,India,Data & Analytics,Senior Consultant,3470.42,9
+E0967,Philippines,Business Process Services,Senior Consultant,3604.98,4
+E0968,Singapore,Business Process Services,Consultant,6112.45,4
+E0969,Malaysia,Cloud Services,Consultant,3017.95,1
+E0970,India,Cloud Services,Analyst,1881.05,6
+E0971,India,Cloud Services,Consultant,2159.88,4
+E0972,Singapore,Technology Consulting,Senior Consultant,9275.5,2
+E0973,Singapore,Data & Analytics,Senior Consultant,9572.97,7
+E0974,Philippines,Digital Transformation,Consultant,2334.84,4
+E0975,India,Technology Consulting,Consultant,2234.76,3
+E0976,Malaysia,Data & Analytics,Analyst,2351.28,8
+E0977,India,Data & Analytics,Analyst,1811.72,1
+E0978,India,Digital Transformation,Analyst,1852.48,15
+E0979,India,Business Process Services,Consultant,2485.19,8
+E0980,Singapore,Data & Analytics,Manager,12588.22,15
+E0981,Philippines,Cloud Services,Consultant,2358.35,14
+E0982,Australia,Technology Consulting,Analyst,6369.43,15
+E0983,Australia,Digital Transformation,Analyst,6608.98,9
+E0984,India,Digital Transformation,Analyst,1681.18,7
+E0985,Singapore,Cloud Services,Senior Consultant,9990.45,11
+E0986,Philippines,Cloud Services,Consultant,2579.81,2
+E0987,India,Cloud Services,Senior Consultant,3358.81,13
+E0988,Singapore,Cloud Services,Senior Consultant,10120.94,5
+E0989,India,Digital Transformation,Analyst,1505.78,1
+E0990,Australia,Data & Analytics,Consultant,7996.1,4
+E0991,Malaysia,Data & Analytics,Manager,6241.0,4
+E0992,Australia,Cloud Services,Consultant,6805.95,1
+E0993,Australia,Technology Consulting,Analyst,6640.73,11
+E0994,India,Digital Transformation,Manager,4317.97,2
+E0995,Philippines,Cloud Services,Senior Consultant,3092.82,13
+E0996,India,Cloud Services,Consultant,2408.8,7
+E0997,Malaysia,Business Process Services,Consultant,3408.37,11
+E0998,Singapore,Business Process Services,Analyst,5252.76,6
+E0999,Philippines,Data & Analytics,Senior Consultant,3367.29,2
+E1000,India,Cloud Services,Consultant,2433.77,3

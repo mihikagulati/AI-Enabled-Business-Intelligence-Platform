@@ -1,0 +1,1201 @@
+month,business_unit,country,budget_revenue_sgd,budget_cost_sgd,budget_profit_sgd
+2022-01-01,Business Process Services,Australia,296193.36,464901.12,-168707.76
+2022-01-01,Business Process Services,India,489714.96,205229.38,284485.58
+2022-01-01,Business Process Services,Malaysia,224077.43,132129.79,91947.64
+2022-01-01,Business Process Services,Philippines,225725.89,106437.89,119288.0
+2022-01-01,Business Process Services,Singapore,355021.45,437374.08,-82352.63
+2022-01-01,Cloud Services,Australia,469681.6,391495.68,78185.92
+2022-01-01,Cloud Services,India,888358.5,205229.38,683129.12
+2022-01-01,Cloud Services,Malaysia,368486.96,117448.7,251038.26
+2022-01-01,Cloud Services,Philippines,423824.34,99097.34,324727.0
+2022-01-01,Cloud Services,Singapore,667818.03,427433.76,240384.27
+2022-01-01,Data & Analytics,Australia,385179.38,342558.72,42620.66
+2022-01-01,Data & Analytics,India,878169.94,205229.38,672940.56
+2022-01-01,Data & Analytics,Malaysia,540385.7,185960.45,354425.25
+2022-01-01,Data & Analytics,Philippines,425868.29,106437.89,319430.4
+2022-01-01,Data & Analytics,Singapore,687395.21,477135.36,210259.85
+2022-01-01,Digital Transformation,Australia,517578.88,391495.68,126083.2
+2022-01-01,Digital Transformation,India,1095201.39,211958.21,883243.18
+2022-01-01,Digital Transformation,Malaysia,539448.03,156598.27,382849.76
+2022-01-01,Digital Transformation,Philippines,637942.9,139470.34,498472.56
+2022-01-01,Digital Transformation,Singapore,740170.94,437374.08,302796.86
+2022-01-01,Technology Consulting,Australia,360359.49,281387.52,78971.97
+2022-01-01,Technology Consulting,India,1325275.61,272517.7,1052757.91
+2022-01-01,Technology Consulting,Malaysia,456598.21,146810.88,309787.33
+2022-01-01,Technology Consulting,Philippines,438625.42,102767.62,335857.8
+2022-01-01,Technology Consulting,Singapore,592567.83,387672.48,204895.35
+2022-02-01,Business Process Services,Australia,321411.09,464901.12,-143490.03
+2022-02-01,Business Process Services,India,486436.45,205229.38,281207.07
+2022-02-01,Business Process Services,Malaysia,221863.58,132129.79,89733.79
+2022-02-01,Business Process Services,Philippines,232265.77,106437.89,125827.88
+2022-02-01,Business Process Services,Singapore,370186.32,437374.08,-67187.76
+2022-02-01,Cloud Services,Australia,485333.36,391495.68,93837.68
+2022-02-01,Cloud Services,India,913034.04,205229.38,707804.66
+2022-02-01,Cloud Services,Malaysia,371440.67,117448.7,253991.97
+2022-02-01,Cloud Services,Philippines,412682.0,99097.34,313584.66
+2022-02-01,Cloud Services,Singapore,619873.97,427433.76,192440.21
+2022-02-01,Data & Analytics,Australia,389238.72,342558.72,46680.0
+2022-02-01,Data & Analytics,India,834508.13,205229.38,629278.75
+2022-02-01,Data & Analytics,Malaysia,531658.48,185960.45,345698.03
+2022-02-01,Data & Analytics,Philippines,420771.84,106437.89,314333.95
+2022-02-01,Data & Analytics,Singapore,702958.23,477135.36,225822.87
+2022-02-01,Digital Transformation,Australia,523026.21,391495.68,131530.53
+2022-02-01,Digital Transformation,India,1107623.56,211958.21,895665.35
+2022-02-01,Digital Transformation,Malaysia,543693.67,156598.27,387095.4
+2022-02-01,Digital Transformation,Philippines,665692.14,139470.34,526221.8
+2022-02-01,Digital Transformation,Singapore,763644.55,437374.08,326270.47
+2022-02-01,Technology Consulting,Australia,376037.6,281387.52,94650.08
+2022-02-01,Technology Consulting,India,1302131.23,272517.7,1029613.53
+2022-02-01,Technology Consulting,Malaysia,457907.84,146810.88,311096.96
+2022-02-01,Technology Consulting,Philippines,437505.62,102767.62,334738.0
+2022-02-01,Technology Consulting,Singapore,596254.66,387672.48,208582.18
+2022-03-01,Business Process Services,Australia,295450.47,464901.12,-169450.65
+2022-03-01,Business Process Services,India,498502.9,205229.38,293273.52
+2022-03-01,Business Process Services,Malaysia,217647.72,132129.79,85517.93
+2022-03-01,Business Process Services,Philippines,226073.59,106437.89,119635.7
+2022-03-01,Business Process Services,Singapore,343368.77,437374.08,-94005.31
+2022-03-01,Cloud Services,Australia,481702.06,391495.68,90206.38
+2022-03-01,Cloud Services,India,897756.02,205229.38,692526.64
+2022-03-01,Cloud Services,Malaysia,376259.62,117448.7,258810.92
+2022-03-01,Cloud Services,Philippines,415865.87,99097.34,316768.53
+2022-03-01,Cloud Services,Singapore,645531.05,427433.76,218097.29
+2022-03-01,Data & Analytics,Australia,417261.69,342558.72,74702.97
+2022-03-01,Data & Analytics,India,850085.45,205229.38,644856.07
+2022-03-01,Data & Analytics,Malaysia,571422.67,185960.45,385462.22
+2022-03-01,Data & Analytics,Philippines,419038.31,106437.89,312600.42
+2022-03-01,Data & Analytics,Singapore,684424.44,477135.36,207289.08
+2022-03-01,Digital Transformation,Australia,514375.96,391495.68,122880.28
+2022-03-01,Digital Transformation,India,1099392.24,211958.21,887434.03
+2022-03-01,Digital Transformation,Malaysia,517901.88,156598.27,361303.61
+2022-03-01,Digital Transformation,Philippines,620153.27,139470.34,480682.93
+2022-03-01,Digital Transformation,Singapore,725663.77,437374.08,288289.69
+2022-03-01,Technology Consulting,Australia,352867.14,281387.52,71479.62
+2022-03-01,Technology Consulting,India,1325944.05,272517.7,1053426.35
+2022-03-01,Technology Consulting,Malaysia,458583.01,146810.88,311772.13
+2022-03-01,Technology Consulting,Philippines,439794.6,102767.62,337026.98
+2022-03-01,Technology Consulting,Singapore,617585.23,387672.48,229912.75
+2022-04-01,Business Process Services,Australia,298500.32,464901.12,-166400.8
+2022-04-01,Business Process Services,India,475089.31,205229.38,269859.93
+2022-04-01,Business Process Services,Malaysia,211006.46,132129.79,78876.67
+2022-04-01,Business Process Services,Philippines,244939.95,106437.89,138502.06
+2022-04-01,Business Process Services,Singapore,355506.31,437374.08,-81867.77
+2022-04-01,Cloud Services,Australia,474973.33,391495.68,83477.65
+2022-04-01,Cloud Services,India,926443.81,205229.38,721214.43
+2022-04-01,Cloud Services,Malaysia,358841.44,117448.7,241392.74
+2022-04-01,Cloud Services,Philippines,418215.28,99097.34,319117.94
+2022-04-01,Cloud Services,Singapore,669250.3,427433.76,241816.54
+2022-04-01,Data & Analytics,Australia,403364.82,342558.72,60806.1
+2022-04-01,Data & Analytics,India,891496.5,205229.38,686267.12
+2022-04-01,Data & Analytics,Malaysia,554308.01,185960.45,368347.56
+2022-04-01,Data & Analytics,Philippines,430194.07,106437.89,323756.18
+2022-04-01,Data & Analytics,Singapore,669051.05,477135.36,191915.69
+2022-04-01,Digital Transformation,Australia,527899.91,391495.68,136404.23
+2022-04-01,Digital Transformation,India,1037559.79,211958.21,825601.58
+2022-04-01,Digital Transformation,Malaysia,514804.69,156598.27,358206.42
+2022-04-01,Digital Transformation,Philippines,663170.41,139470.34,523700.07
+2022-04-01,Digital Transformation,Singapore,760678.2,437374.08,323304.12
+2022-04-01,Technology Consulting,Australia,345041.52,281387.52,63654.0
+2022-04-01,Technology Consulting,India,1303554.09,272517.7,1031036.39
+2022-04-01,Technology Consulting,Malaysia,449935.17,146810.88,303124.29
+2022-04-01,Technology Consulting,Philippines,420890.12,102767.62,318122.5
+2022-04-01,Technology Consulting,Singapore,625272.34,387672.48,237599.86
+2022-05-01,Business Process Services,Australia,300304.89,464901.12,-164596.23
+2022-05-01,Business Process Services,India,478973.9,205229.38,273744.52
+2022-05-01,Business Process Services,Malaysia,210957.72,132129.79,78827.93
+2022-05-01,Business Process Services,Philippines,240687.6,106437.89,134249.71
+2022-05-01,Business Process Services,Singapore,344282.15,437374.08,-93091.93
+2022-05-01,Cloud Services,Australia,478362.75,391495.68,86867.07
+2022-05-01,Cloud Services,India,887228.83,205229.38,681999.45
+2022-05-01,Cloud Services,Malaysia,366792.39,117448.7,249343.69
+2022-05-01,Cloud Services,Philippines,386333.21,99097.34,287235.87
+2022-05-01,Cloud Services,Singapore,621468.48,427433.76,194034.72
+2022-05-01,Data & Analytics,Australia,407103.68,342558.72,64544.96
+2022-05-01,Data & Analytics,India,871442.28,205229.38,666212.9
+2022-05-01,Data & Analytics,Malaysia,557624.05,185960.45,371663.6
+2022-05-01,Data & Analytics,Philippines,398487.57,106437.89,292049.68
+2022-05-01,Data & Analytics,Singapore,659279.21,477135.36,182143.85
+2022-05-01,Digital Transformation,Australia,565944.87,391495.68,174449.19
+2022-05-01,Digital Transformation,India,1040857.23,211958.21,828899.02
+2022-05-01,Digital Transformation,Malaysia,529397.59,156598.27,372799.32
+2022-05-01,Digital Transformation,Philippines,662474.99,139470.34,523004.65
+2022-05-01,Digital Transformation,Singapore,769314.45,437374.08,331940.37
+2022-05-01,Technology Consulting,Australia,358034.55,281387.52,76647.03
+2022-05-01,Technology Consulting,India,1210869.03,272517.7,938351.33
+2022-05-01,Technology Consulting,Malaysia,485268.19,146810.88,338457.31
+2022-05-01,Technology Consulting,Philippines,450648.05,102767.62,347880.43
+2022-05-01,Technology Consulting,Singapore,615485.47,387672.48,227812.99
+2022-06-01,Business Process Services,Australia,308761.21,464901.12,-156139.91
+2022-06-01,Business Process Services,India,492218.5,205229.38,286989.12
+2022-06-01,Business Process Services,Malaysia,229381.6,132129.79,97251.81
+2022-06-01,Business Process Services,Philippines,229215.07,106437.89,122777.18
+2022-06-01,Business Process Services,Singapore,343356.2,437374.08,-94017.88
+2022-06-01,Cloud Services,Australia,482364.61,391495.68,90868.93
+2022-06-01,Cloud Services,India,944947.23,205229.38,739717.85
+2022-06-01,Cloud Services,Malaysia,348727.6,117448.7,231278.9
+2022-06-01,Cloud Services,Philippines,417419.17,99097.34,318321.83
+2022-06-01,Cloud Services,Singapore,646087.41,427433.76,218653.65
+2022-06-01,Data & Analytics,Australia,389452.5,342558.72,46893.78
+2022-06-01,Data & Analytics,India,852020.18,205229.38,646790.8
+2022-06-01,Data & Analytics,Malaysia,536908.06,185960.45,350947.61
+2022-06-01,Data & Analytics,Philippines,417453.5,106437.89,311015.61
+2022-06-01,Data & Analytics,Singapore,704735.69,477135.36,227600.33
+2022-06-01,Digital Transformation,Australia,520641.42,391495.68,129145.74
+2022-06-01,Digital Transformation,India,1039695.67,211958.21,827737.46
+2022-06-01,Digital Transformation,Malaysia,548155.9,156598.27,391557.63
+2022-06-01,Digital Transformation,Philippines,646342.13,139470.34,506871.79
+2022-06-01,Digital Transformation,Singapore,723698.78,437374.08,286324.7
+2022-06-01,Technology Consulting,Australia,362453.29,281387.52,81065.77
+2022-06-01,Technology Consulting,India,1241719.32,272517.7,969201.62
+2022-06-01,Technology Consulting,Malaysia,460217.04,146810.88,313406.16
+2022-06-01,Technology Consulting,Philippines,430476.08,102767.62,327708.46
+2022-06-01,Technology Consulting,Singapore,588224.06,387672.48,200551.58
+2022-07-01,Business Process Services,Australia,323129.12,464901.12,-141772.0
+2022-07-01,Business Process Services,India,501217.99,205229.38,295988.61
+2022-07-01,Business Process Services,Malaysia,215369.5,132129.79,83239.71
+2022-07-01,Business Process Services,Philippines,225229.41,106437.89,118791.52
+2022-07-01,Business Process Services,Singapore,344007.92,437374.08,-93366.16
+2022-07-01,Cloud Services,Australia,499137.77,391495.68,107642.09
+2022-07-01,Cloud Services,India,944486.68,205229.38,739257.3
+2022-07-01,Cloud Services,Malaysia,354777.12,117448.7,237328.42
+2022-07-01,Cloud Services,Philippines,412090.36,99097.34,312993.02
+2022-07-01,Cloud Services,Singapore,617747.99,427433.76,190314.23
+2022-07-01,Data & Analytics,Australia,394190.53,342558.72,51631.81
+2022-07-01,Data & Analytics,India,883272.15,205229.38,678042.77
+2022-07-01,Data & Analytics,Malaysia,548274.35,185960.45,362313.9
+2022-07-01,Data & Analytics,Philippines,413967.64,106437.89,307529.75
+2022-07-01,Data & Analytics,Singapore,667074.56,477135.36,189939.2
+2022-07-01,Digital Transformation,Australia,516965.58,391495.68,125469.9
+2022-07-01,Digital Transformation,India,1106755.43,211958.21,894797.22
+2022-07-01,Digital Transformation,Malaysia,516985.04,156598.27,360386.77
+2022-07-01,Digital Transformation,Philippines,619371.88,139470.34,479901.54
+2022-07-01,Digital Transformation,Singapore,760201.8,437374.08,322827.72
+2022-07-01,Technology Consulting,Australia,344549.57,281387.52,63162.05
+2022-07-01,Technology Consulting,India,1309345.22,272517.7,1036827.52
+2022-07-01,Technology Consulting,Malaysia,484685.18,146810.88,337874.3
+2022-07-01,Technology Consulting,Philippines,456993.48,102767.62,354225.86
+2022-07-01,Technology Consulting,Singapore,597154.54,387672.48,209482.06
+2022-08-01,Business Process Services,Australia,321084.98,464901.12,-143816.14
+2022-08-01,Business Process Services,India,486166.45,205229.38,280937.07
+2022-08-01,Business Process Services,Malaysia,216889.41,132129.79,84759.62
+2022-08-01,Business Process Services,Philippines,229595.01,106437.89,123157.12
+2022-08-01,Business Process Services,Singapore,341043.1,437374.08,-96330.98
+2022-08-01,Cloud Services,Australia,502194.54,391495.68,110698.86
+2022-08-01,Cloud Services,India,884934.88,205229.38,679705.5
+2022-08-01,Cloud Services,Malaysia,372878.24,117448.7,255429.54
+2022-08-01,Cloud Services,Philippines,385489.07,99097.34,286391.73
+2022-08-01,Cloud Services,Singapore,634595.05,427433.76,207161.29
+2022-08-01,Data & Analytics,Australia,385389.85,342558.72,42831.13
+2022-08-01,Data & Analytics,India,878012.63,205229.38,672783.25
+2022-08-01,Data & Analytics,Malaysia,557859.82,185960.45,371899.37
+2022-08-01,Data & Analytics,Philippines,420685.92,106437.89,314248.03
+2022-08-01,Data & Analytics,Singapore,696115.16,477135.36,218979.8
+2022-08-01,Digital Transformation,Australia,518069.27,391495.68,126573.59
+2022-08-01,Digital Transformation,India,1032428.09,211958.21,820469.88
+2022-08-01,Digital Transformation,Malaysia,557467.44,156598.27,400869.17
+2022-08-01,Digital Transformation,Philippines,669343.27,139470.34,529872.93
+2022-08-01,Digital Transformation,Singapore,740935.42,437374.08,303561.34
+2022-08-01,Technology Consulting,Australia,376411.69,281387.52,95024.17
+2022-08-01,Technology Consulting,India,1208368.98,272517.7,935851.28
+2022-08-01,Technology Consulting,Malaysia,453369.21,146810.88,306558.33
+2022-08-01,Technology Consulting,Philippines,438009.26,102767.62,335241.64
+2022-08-01,Technology Consulting,Singapore,592481.96,387672.48,204809.48
+2022-09-01,Business Process Services,Australia,299530.42,464901.12,-165370.7
+2022-09-01,Business Process Services,India,511686.2,205229.38,306456.82
+2022-09-01,Business Process Services,Malaysia,208996.15,132129.79,76866.36
+2022-09-01,Business Process Services,Philippines,225503.32,106437.89,119065.43
+2022-09-01,Business Process Services,Singapore,344079.87,437374.08,-93294.21
+2022-09-01,Cloud Services,Australia,477163.94,391495.68,85668.26
+2022-09-01,Cloud Services,India,942198.73,205229.38,736969.35
+2022-09-01,Cloud Services,Malaysia,356437.24,117448.7,238988.54
+2022-09-01,Cloud Services,Philippines,391461.3,99097.34,292363.96
+2022-09-01,Cloud Services,Singapore,665924.82,427433.76,238491.06
+2022-09-01,Data & Analytics,Australia,412196.79,342558.72,69638.07
+2022-09-01,Data & Analytics,India,912280.91,205229.38,707051.53
+2022-09-01,Data & Analytics,Malaysia,542289.25,185960.45,356328.8
+2022-09-01,Data & Analytics,Philippines,413822.18,106437.89,307384.29
+2022-09-01,Data & Analytics,Singapore,696734.54,477135.36,219599.18
+2022-09-01,Digital Transformation,Australia,544469.24,391495.68,152973.56
+2022-09-01,Digital Transformation,India,1070404.74,211958.21,858446.53
+2022-09-01,Digital Transformation,Malaysia,528148.84,156598.27,371550.57
+2022-09-01,Digital Transformation,Philippines,611542.49,139470.34,472072.15
+2022-09-01,Digital Transformation,Singapore,710195.63,437374.08,272821.55
+2022-09-01,Technology Consulting,Australia,343904.22,281387.52,62516.7
+2022-09-01,Technology Consulting,India,1259796.48,272517.7,987278.78
+2022-09-01,Technology Consulting,Malaysia,444640.6,146810.88,297829.72
+2022-09-01,Technology Consulting,Philippines,421000.12,102767.62,318232.5
+2022-09-01,Technology Consulting,Singapore,597355.83,387672.48,209683.35
+2022-10-01,Business Process Services,Australia,297757.51,464901.12,-167143.61
+2022-10-01,Business Process Services,India,516749.85,205229.38,311520.47
+2022-10-01,Business Process Services,Malaysia,227696.48,132129.79,95566.69
+2022-10-01,Business Process Services,Philippines,245630.53,106437.89,139192.64
+2022-10-01,Business Process Services,Singapore,366403.89,437374.08,-70970.19
+2022-10-01,Cloud Services,Australia,495451.32,391495.68,103955.64
+2022-10-01,Cloud Services,India,940990.15,205229.38,735760.77
+2022-10-01,Cloud Services,Malaysia,366403.18,117448.7,248954.48
+2022-10-01,Cloud Services,Philippines,397569.31,99097.34,298471.97
+2022-10-01,Cloud Services,Singapore,658793.13,427433.76,231359.37
+2022-10-01,Data & Analytics,Australia,399562.81,342558.72,57004.09
+2022-10-01,Data & Analytics,India,842432.15,205229.38,637202.77
+2022-10-01,Data & Analytics,Malaysia,556677.27,185960.45,370716.82
+2022-10-01,Data & Analytics,Philippines,419768.38,106437.89,313330.49
+2022-10-01,Data & Analytics,Singapore,706517.19,477135.36,229381.83
+2022-10-01,Digital Transformation,Australia,514265.4,391495.68,122769.72
+2022-10-01,Digital Transformation,India,1109673.41,211958.21,897715.2
+2022-10-01,Digital Transformation,Malaysia,542129.46,156598.27,385531.19
+2022-10-01,Digital Transformation,Philippines,664060.67,139470.34,524590.33
+2022-10-01,Digital Transformation,Singapore,709665.32,437374.08,272291.24
+2022-10-01,Technology Consulting,Australia,350687.34,281387.52,69299.82
+2022-10-01,Technology Consulting,India,1266631.27,272517.7,994113.57
+2022-10-01,Technology Consulting,Malaysia,472133.06,146810.88,325322.18
+2022-10-01,Technology Consulting,Philippines,422401.02,102767.62,319633.4
+2022-10-01,Technology Consulting,Singapore,604368.79,387672.48,216696.31
+2022-11-01,Business Process Services,Australia,315131.77,464901.12,-149769.35
+2022-11-01,Business Process Services,India,475665.63,205229.38,270436.25
+2022-11-01,Business Process Services,Malaysia,217776.9,132129.79,85647.11
+2022-11-01,Business Process Services,Philippines,226515.42,106437.89,120077.53
+2022-11-01,Business Process Services,Singapore,349038.08,437374.08,-88336.0
+2022-11-01,Cloud Services,Australia,478892.72,391495.68,87397.04
+2022-11-01,Cloud Services,India,951242.67,205229.38,746013.29
+2022-11-01,Cloud Services,Malaysia,357177.92,117448.7,239729.22
+2022-11-01,Cloud Services,Philippines,422482.15,99097.34,323384.81
+2022-11-01,Cloud Services,Singapore,627461.73,427433.76,200027.97
+2022-11-01,Data & Analytics,Australia,404108.22,342558.72,61549.5
+2022-11-01,Data & Analytics,India,894709.97,205229.38,689480.59
+2022-11-01,Data & Analytics,Malaysia,553550.56,185960.45,367590.11
+2022-11-01,Data & Analytics,Philippines,424079.15,106437.89,317641.26
+2022-11-01,Data & Analytics,Singapore,693021.13,477135.36,215885.77
+2022-11-01,Digital Transformation,Australia,556999.11,391495.68,165503.43
+2022-11-01,Digital Transformation,India,1009371.93,211958.21,797413.72
+2022-11-01,Digital Transformation,Malaysia,541664.48,156598.27,385066.21
+2022-11-01,Digital Transformation,Philippines,622828.32,139470.34,483357.98
+2022-11-01,Digital Transformation,Singapore,748417.8,437374.08,311043.72
+2022-11-01,Technology Consulting,Australia,359749.1,281387.52,78361.58
+2022-11-01,Technology Consulting,India,1239071.91,272517.7,966554.21
+2022-11-01,Technology Consulting,Malaysia,486027.84,146810.88,339216.96
+2022-11-01,Technology Consulting,Philippines,448270.61,102767.62,345502.99
+2022-11-01,Technology Consulting,Singapore,594437.53,387672.48,206765.05
+2022-12-01,Business Process Services,Australia,311910.15,464901.12,-152990.97
+2022-12-01,Business Process Services,India,490574.69,205229.38,285345.31
+2022-12-01,Business Process Services,Malaysia,228966.48,132129.79,96836.69
+2022-12-01,Business Process Services,Philippines,233797.38,106437.89,127359.49
+2022-12-01,Business Process Services,Singapore,373864.56,437374.08,-63509.52
+2022-12-01,Cloud Services,Australia,481834.59,391495.68,90338.91
+2022-12-01,Cloud Services,India,929941.15,205229.38,724711.77
+2022-12-01,Cloud Services,Malaysia,359284.63,117448.7,241835.93
+2022-12-01,Cloud Services,Philippines,403876.61,99097.34,304779.27
+2022-12-01,Cloud Services,Singapore,622033.33,427433.76,194599.57
+2022-12-01,Data & Analytics,Australia,386631.92,342558.72,44073.2
+2022-12-01,Data & Analytics,India,907199.15,205229.38,701969.77
+2022-12-01,Data & Analytics,Malaysia,572340.67,185960.45,386380.22
+2022-12-01,Data & Analytics,Philippines,400303.09,106437.89,293865.2
+2022-12-01,Data & Analytics,Singapore,666257.78,477135.36,189122.42
+2022-12-01,Digital Transformation,Australia,544197.11,391495.68,152701.43
+2022-12-01,Digital Transformation,India,1013952.16,211958.21,801993.95
+2022-12-01,Digital Transformation,Malaysia,541015.6,156598.27,384417.33
+2022-12-01,Digital Transformation,Philippines,671638.85,139470.34,532168.51
+2022-12-01,Digital Transformation,Singapore,713274.69,437374.08,275900.61
+2022-12-01,Technology Consulting,Australia,351024.79,281387.52,69637.27
+2022-12-01,Technology Consulting,India,1282874.28,272517.7,1010356.58
+2022-12-01,Technology Consulting,Malaysia,470765.45,146810.88,323954.57
+2022-12-01,Technology Consulting,Philippines,453200.32,102767.62,350432.7
+2022-12-01,Technology Consulting,Singapore,624792.38,387672.48,237119.9
+2023-01-01,Business Process Services,Australia,308188.21,483497.16,-175308.95
+2023-01-01,Business Process Services,India,514736.91,213438.55,301298.36
+2023-01-01,Business Process Services,Malaysia,217758.2,137414.98,80343.22
+2023-01-01,Business Process Services,Philippines,237773.72,110695.4,127078.32
+2023-01-01,Business Process Services,Singapore,352041.46,454869.04,-102827.58
+2023-01-01,Cloud Services,Australia,483902.19,407155.51,76746.68
+2023-01-01,Cloud Services,India,877789.68,213438.55,664351.13
+2023-01-01,Cloud Services,Malaysia,349170.19,122146.65,227023.54
+2023-01-01,Cloud Services,Philippines,406844.79,103061.24,303783.55
+2023-01-01,Cloud Services,Singapore,653666.97,444531.11,209135.86
+2023-01-01,Data & Analytics,Australia,414568.25,356261.07,58307.18
+2023-01-01,Data & Analytics,India,907669.96,213438.55,694231.41
+2023-01-01,Data & Analytics,Malaysia,538870.12,193398.87,345471.25
+2023-01-01,Data & Analytics,Philippines,416758.2,110695.4,306062.8
+2023-01-01,Data & Analytics,Singapore,669055.98,496220.77,172835.21
+2023-01-01,Digital Transformation,Australia,545374.81,407155.51,138219.3
+2023-01-01,Digital Transformation,India,1012634.37,220436.54,792197.83
+2023-01-01,Digital Transformation,Malaysia,563865.24,162862.2,401003.04
+2023-01-01,Digital Transformation,Philippines,645904.23,145049.15,500855.08
+2023-01-01,Digital Transformation,Singapore,716946.83,454869.04,262077.79
+2023-01-01,Technology Consulting,Australia,344109.81,292643.02,51466.79
+2023-01-01,Technology Consulting,India,1288213.83,283418.4,1004795.43
+2023-01-01,Technology Consulting,Malaysia,479119.4,152683.32,326436.08
+2023-01-01,Technology Consulting,Philippines,424079.6,106878.32,317201.28
+2023-01-01,Technology Consulting,Singapore,635627.92,403179.38,232448.54
+2023-02-01,Business Process Services,Australia,316796.0,483497.16,-166701.16
+2023-02-01,Business Process Services,India,511009.16,213438.55,297570.61
+2023-02-01,Business Process Services,Malaysia,216808.58,137414.98,79393.6
+2023-02-01,Business Process Services,Philippines,242785.15,110695.4,132089.75
+2023-02-01,Business Process Services,Singapore,350542.46,454869.04,-104326.58
+2023-02-01,Cloud Services,Australia,493813.8,407155.51,86658.29
+2023-02-01,Cloud Services,India,951257.55,213438.55,737819.0
+2023-02-01,Cloud Services,Malaysia,371512.05,122146.65,249365.4
+2023-02-01,Cloud Services,Philippines,384414.99,103061.24,281353.75
+2023-02-01,Cloud Services,Singapore,643282.43,444531.11,198751.32
+2023-02-01,Data & Analytics,Australia,383342.26,356261.07,27081.19
+2023-02-01,Data & Analytics,India,900757.57,213438.55,687319.02
+2023-02-01,Data & Analytics,Malaysia,544834.4,193398.87,351435.53
+2023-02-01,Data & Analytics,Philippines,428115.48,110695.4,317420.08
+2023-02-01,Data & Analytics,Singapore,694547.63,496220.77,198326.86
+2023-02-01,Digital Transformation,Australia,514872.66,407155.51,107717.15
+2023-02-01,Digital Transformation,India,1084496.47,220436.54,864059.93
+2023-02-01,Digital Transformation,Malaysia,546369.59,162862.2,383507.39
+2023-02-01,Digital Transformation,Philippines,637202.28,145049.15,492153.13
+2023-02-01,Digital Transformation,Singapore,747527.86,454869.04,292658.82
+2023-02-01,Technology Consulting,Australia,344031.34,292643.02,51388.32
+2023-02-01,Technology Consulting,India,1273281.38,283418.4,989862.98
+2023-02-01,Technology Consulting,Malaysia,467622.45,152683.32,314939.13
+2023-02-01,Technology Consulting,Philippines,444400.98,106878.32,337522.66
+2023-02-01,Technology Consulting,Singapore,617478.64,403179.38,214299.26
+2023-03-01,Business Process Services,Australia,320822.02,483497.16,-162675.14
+2023-03-01,Business Process Services,India,513687.7,213438.55,300249.15
+2023-03-01,Business Process Services,Malaysia,212414.85,137414.98,74999.87
+2023-03-01,Business Process Services,Philippines,233817.27,110695.4,123121.87
+2023-03-01,Business Process Services,Singapore,357655.95,454869.04,-97213.09
+2023-03-01,Cloud Services,Australia,498639.68,407155.51,91484.17
+2023-03-01,Cloud Services,India,921683.67,213438.55,708245.12
+2023-03-01,Cloud Services,Malaysia,349089.09,122146.65,226942.44
+2023-03-01,Cloud Services,Philippines,397090.02,103061.24,294028.78
+2023-03-01,Cloud Services,Singapore,630093.98,444531.11,185562.87
+2023-03-01,Data & Analytics,Australia,420261.87,356261.07,64000.8
+2023-03-01,Data & Analytics,India,862353.25,213438.55,648914.7
+2023-03-01,Data & Analytics,Malaysia,548382.09,193398.87,354983.22
+2023-03-01,Data & Analytics,Philippines,431303.12,110695.4,320607.72
+2023-03-01,Data & Analytics,Singapore,681523.27,496220.77,185302.5
+2023-03-01,Digital Transformation,Australia,544768.04,407155.51,137612.53
+2023-03-01,Digital Transformation,India,1080247.27,220436.54,859810.73
+2023-03-01,Digital Transformation,Malaysia,533081.5,162862.2,370219.3
+2023-03-01,Digital Transformation,Philippines,652166.88,145049.15,507117.73
+2023-03-01,Digital Transformation,Singapore,772220.64,454869.04,317351.6
+2023-03-01,Technology Consulting,Australia,371117.28,292643.02,78474.26
+2023-03-01,Technology Consulting,India,1273146.94,283418.4,989728.54
+2023-03-01,Technology Consulting,Malaysia,462576.13,152683.32,309892.81
+2023-03-01,Technology Consulting,Philippines,416929.06,106878.32,310050.74
+2023-03-01,Technology Consulting,Singapore,625107.68,403179.38,221928.3
+2023-04-01,Business Process Services,Australia,318769.15,483497.16,-164728.01
+2023-04-01,Business Process Services,India,475190.07,213438.55,261751.52
+2023-04-01,Business Process Services,Malaysia,222285.95,137414.98,84870.97
+2023-04-01,Business Process Services,Philippines,226150.78,110695.4,115455.38
+2023-04-01,Business Process Services,Singapore,343019.33,454869.04,-111849.71
+2023-04-01,Cloud Services,Australia,462825.04,407155.51,55669.53
+2023-04-01,Cloud Services,India,911611.73,213438.55,698173.18
+2023-04-01,Cloud Services,Malaysia,352409.37,122146.65,230262.72
+2023-04-01,Cloud Services,Philippines,396552.91,103061.24,293491.67
+2023-04-01,Cloud Services,Singapore,654644.43,444531.11,210113.32
+2023-04-01,Data & Analytics,Australia,399875.99,356261.07,43614.92
+2023-04-01,Data & Analytics,India,840879.68,213438.55,627441.13
+2023-04-01,Data & Analytics,Malaysia,547799.68,193398.87,354400.81
+2023-04-01,Data & Analytics,Philippines,420145.59,110695.4,309450.19
+2023-04-01,Data & Analytics,Singapore,666498.94,496220.77,170278.17
+2023-04-01,Digital Transformation,Australia,535360.14,407155.51,128204.63
+2023-04-01,Digital Transformation,India,1072868.24,220436.54,852431.7
+2023-04-01,Digital Transformation,Malaysia,517042.83,162862.2,354180.63
+2023-04-01,Digital Transformation,Philippines,623710.98,145049.15,478661.83
+2023-04-01,Digital Transformation,Singapore,712973.51,454869.04,258104.47
+2023-04-01,Technology Consulting,Australia,365506.4,292643.02,72863.38
+2023-04-01,Technology Consulting,India,1270415.02,283418.4,986996.62
+2023-04-01,Technology Consulting,Malaysia,453475.77,152683.32,300792.45
+2023-04-01,Technology Consulting,Philippines,437339.74,106878.32,330461.42
+2023-04-01,Technology Consulting,Singapore,604087.13,403179.38,200907.75
+2023-05-01,Business Process Services,Australia,314081.18,483497.16,-169415.98
+2023-05-01,Business Process Services,India,504155.47,213438.55,290716.92
+2023-05-01,Business Process Services,Malaysia,229712.71,137414.98,92297.73
+2023-05-01,Business Process Services,Philippines,245600.89,110695.4,134905.49
+2023-05-01,Business Process Services,Singapore,345516.6,454869.04,-109352.44
+2023-05-01,Cloud Services,Australia,469848.83,407155.51,62693.32
+2023-05-01,Cloud Services,India,929007.67,213438.55,715569.12
+2023-05-01,Cloud Services,Malaysia,376497.78,122146.65,254351.13
+2023-05-01,Cloud Services,Philippines,422033.76,103061.24,318972.52
+2023-05-01,Cloud Services,Singapore,671475.03,444531.11,226943.92
+2023-05-01,Data & Analytics,Australia,385551.93,356261.07,29290.86
+2023-05-01,Data & Analytics,India,871987.24,213438.55,658548.69
+2023-05-01,Data & Analytics,Malaysia,537956.13,193398.87,344557.26
+2023-05-01,Data & Analytics,Philippines,415068.63,110695.4,304373.23
+2023-05-01,Data & Analytics,Singapore,698558.37,496220.77,202337.6
+2023-05-01,Digital Transformation,Australia,562582.1,407155.51,155426.59
+2023-05-01,Digital Transformation,India,1079380.31,220436.54,858943.77
+2023-05-01,Digital Transformation,Malaysia,517979.8,162862.2,355117.6
+2023-05-01,Digital Transformation,Philippines,640708.67,145049.15,495659.52
+2023-05-01,Digital Transformation,Singapore,736139.24,454869.04,281270.2
+2023-05-01,Technology Consulting,Australia,355383.76,292643.02,62740.74
+2023-05-01,Technology Consulting,India,1271488.06,283418.4,988069.66
+2023-05-01,Technology Consulting,Malaysia,457537.25,152683.32,304853.93
+2023-05-01,Technology Consulting,Philippines,418919.42,106878.32,312041.1
+2023-05-01,Technology Consulting,Singapore,595467.39,403179.38,192288.01
+2023-06-01,Business Process Services,Australia,311600.47,483497.16,-171896.69
+2023-06-01,Business Process Services,India,493876.44,213438.55,280437.89
+2023-06-01,Business Process Services,Malaysia,228300.75,137414.98,90885.77
+2023-06-01,Business Process Services,Philippines,244240.73,110695.4,133545.33
+2023-06-01,Business Process Services,Singapore,342518.8,454869.04,-112350.24
+2023-06-01,Cloud Services,Australia,472626.51,407155.51,65471.0
+2023-06-01,Cloud Services,India,879357.79,213438.55,665919.24
+2023-06-01,Cloud Services,Malaysia,355757.82,122146.65,233611.17
+2023-06-01,Cloud Services,Philippines,386567.67,103061.24,283506.43
+2023-06-01,Cloud Services,Singapore,666935.41,444531.11,222404.3
+2023-06-01,Data & Analytics,Australia,393224.76,356261.07,36963.69
+2023-06-01,Data & Analytics,India,893473.04,213438.55,680034.49
+2023-06-01,Data & Analytics,Malaysia,543981.87,193398.87,350583.0
+2023-06-01,Data & Analytics,Philippines,420113.38,110695.4,309417.98
+2023-06-01,Data & Analytics,Singapore,689852.47,496220.77,193631.7
+2023-06-01,Digital Transformation,Australia,542042.69,407155.51,134887.18
+2023-06-01,Digital Transformation,India,1101923.77,220436.54,881487.23
+2023-06-01,Digital Transformation,Malaysia,542168.96,162862.2,379306.76
+2023-06-01,Digital Transformation,Philippines,668347.48,145049.15,523298.33
+2023-06-01,Digital Transformation,Singapore,706717.38,454869.04,251848.34
+2023-06-01,Technology Consulting,Australia,358016.33,292643.02,65373.31
+2023-06-01,Technology Consulting,India,1227074.24,283418.4,943655.84
+2023-06-01,Technology Consulting,Malaysia,457716.2,152683.32,305032.88
+2023-06-01,Technology Consulting,Philippines,435116.66,106878.32,328238.34
+2023-06-01,Technology Consulting,Singapore,585822.28,403179.38,182642.9
+2023-07-01,Business Process Services,Australia,301642.59,483497.16,-181854.57
+2023-07-01,Business Process Services,India,473846.36,213438.55,260407.81
+2023-07-01,Business Process Services,Malaysia,217068.88,137414.98,79653.9
+2023-07-01,Business Process Services,Philippines,231397.48,110695.4,120702.08
+2023-07-01,Business Process Services,Singapore,366693.93,454869.04,-88175.11
+2023-07-01,Cloud Services,Australia,466063.72,407155.51,58908.21
+2023-07-01,Cloud Services,India,899085.25,213438.55,685646.7
+2023-07-01,Cloud Services,Malaysia,360580.92,122146.65,238434.27
+2023-07-01,Cloud Services,Philippines,411059.62,103061.24,307998.38
+2023-07-01,Cloud Services,Singapore,611815.96,444531.11,167284.85
+2023-07-01,Data & Analytics,Australia,416790.73,356261.07,60529.66
+2023-07-01,Data & Analytics,India,849301.56,213438.55,635863.01
+2023-07-01,Data & Analytics,Malaysia,544992.48,193398.87,351593.61
+2023-07-01,Data & Analytics,Philippines,423857.59,110695.4,313162.19
+2023-07-01,Data & Analytics,Singapore,669349.5,496220.77,173128.73
+2023-07-01,Digital Transformation,Australia,518621.4,407155.51,111465.89
+2023-07-01,Digital Transformation,India,1015068.79,220436.54,794632.25
+2023-07-01,Digital Transformation,Malaysia,520547.34,162862.2,357685.14
+2023-07-01,Digital Transformation,Philippines,653730.44,145049.15,508681.29
+2023-07-01,Digital Transformation,Singapore,773750.52,454869.04,318881.48
+2023-07-01,Technology Consulting,Australia,341765.33,292643.02,49122.31
+2023-07-01,Technology Consulting,India,1279556.95,283418.4,996138.55
+2023-07-01,Technology Consulting,Malaysia,468893.91,152683.32,316210.59
+2023-07-01,Technology Consulting,Philippines,442457.57,106878.32,335579.25
+2023-07-01,Technology Consulting,Singapore,621133.46,403179.38,217954.08
+2023-08-01,Business Process Services,Australia,299736.39,483497.16,-183760.77
+2023-08-01,Business Process Services,India,495731.05,213438.55,282292.5
+2023-08-01,Business Process Services,Malaysia,215055.57,137414.98,77640.59
+2023-08-01,Business Process Services,Philippines,235497.58,110695.4,124802.18
+2023-08-01,Business Process Services,Singapore,372781.28,454869.04,-82087.76
+2023-08-01,Cloud Services,Australia,474886.28,407155.51,67730.77
+2023-08-01,Cloud Services,India,935470.62,213438.55,722032.07
+2023-08-01,Cloud Services,Malaysia,376299.76,122146.65,254153.11
+2023-08-01,Cloud Services,Philippines,407207.13,103061.24,304145.89
+2023-08-01,Cloud Services,Singapore,616479.03,444531.11,171947.92
+2023-08-01,Data & Analytics,Australia,401098.48,356261.07,44837.41
+2023-08-01,Data & Analytics,India,890966.04,213438.55,677527.49
+2023-08-01,Data & Analytics,Malaysia,556272.87,193398.87,362874.0
+2023-08-01,Data & Analytics,Philippines,425680.74,110695.4,314985.34
+2023-08-01,Data & Analytics,Singapore,693342.51,496220.77,197121.74
+2023-08-01,Digital Transformation,Australia,554999.77,407155.51,147844.26
+2023-08-01,Digital Transformation,India,1033512.6,220436.54,813076.06
+2023-08-01,Digital Transformation,Malaysia,535123.96,162862.2,372261.76
+2023-08-01,Digital Transformation,Philippines,632355.71,145049.15,487306.56
+2023-08-01,Digital Transformation,Singapore,774354.01,454869.04,319484.97
+2023-08-01,Technology Consulting,Australia,359009.18,292643.02,66366.16
+2023-08-01,Technology Consulting,India,1290768.76,283418.4,1007350.36
+2023-08-01,Technology Consulting,Malaysia,482872.28,152683.32,330188.96
+2023-08-01,Technology Consulting,Philippines,448600.83,106878.32,341722.51
+2023-08-01,Technology Consulting,Singapore,582047.75,403179.38,178868.37
+2023-09-01,Business Process Services,Australia,316816.89,483497.16,-166680.27
+2023-09-01,Business Process Services,India,481836.11,213438.55,268397.56
+2023-09-01,Business Process Services,Malaysia,226600.46,137414.98,89185.48
+2023-09-01,Business Process Services,Philippines,227093.04,110695.4,116397.64
+2023-09-01,Business Process Services,Singapore,339493.78,454869.04,-115375.26
+2023-09-01,Cloud Services,Australia,484817.16,407155.51,77661.65
+2023-09-01,Cloud Services,India,931368.48,213438.55,717929.93
+2023-09-01,Cloud Services,Malaysia,359462.67,122146.65,237316.02
+2023-09-01,Cloud Services,Philippines,395968.62,103061.24,292907.38
+2023-09-01,Cloud Services,Singapore,655605.73,444531.11,211074.62
+2023-09-01,Data & Analytics,Australia,387065.23,356261.07,30804.16
+2023-09-01,Data & Analytics,India,868312.46,213438.55,654873.91
+2023-09-01,Data & Analytics,Malaysia,520618.83,193398.87,327219.96
+2023-09-01,Data & Analytics,Philippines,418206.03,110695.4,307510.63
+2023-09-01,Data & Analytics,Singapore,656881.3,496220.77,160660.53
+2023-09-01,Digital Transformation,Australia,541286.87,407155.51,134131.36
+2023-09-01,Digital Transformation,India,1009555.82,220436.54,789119.28
+2023-09-01,Digital Transformation,Malaysia,550259.75,162862.2,387397.55
+2023-09-01,Digital Transformation,Philippines,622694.14,145049.15,477644.99
+2023-09-01,Digital Transformation,Singapore,746492.46,454869.04,291623.42
+2023-09-01,Technology Consulting,Australia,363494.77,292643.02,70851.75
+2023-09-01,Technology Consulting,India,1221986.5,283418.4,938568.1
+2023-09-01,Technology Consulting,Malaysia,456007.99,152683.32,303324.67
+2023-09-01,Technology Consulting,Philippines,429877.0,106878.32,322998.68
+2023-09-01,Technology Consulting,Singapore,612838.53,403179.38,209659.15
+2023-10-01,Business Process Services,Australia,298241.24,483497.16,-185255.92
+2023-10-01,Business Process Services,India,514839.64,213438.55,301401.09
+2023-10-01,Business Process Services,Malaysia,210497.8,137414.98,73082.82
+2023-10-01,Business Process Services,Philippines,244264.4,110695.4,133569.0
+2023-10-01,Business Process Services,Singapore,361675.17,454869.04,-93193.87
+2023-10-01,Cloud Services,Australia,485215.14,407155.51,78059.63
+2023-10-01,Cloud Services,India,893129.52,213438.55,679690.97
+2023-10-01,Cloud Services,Malaysia,374704.37,122146.65,252557.72
+2023-10-01,Cloud Services,Philippines,409375.59,103061.24,306314.35
+2023-10-01,Cloud Services,Singapore,669078.25,444531.11,224547.14
+2023-10-01,Data & Analytics,Australia,395188.93,356261.07,38927.86
+2023-10-01,Data & Analytics,India,869728.34,213438.55,656289.79
+2023-10-01,Data & Analytics,Malaysia,539596.87,193398.87,346198.0
+2023-10-01,Data & Analytics,Philippines,411259.9,110695.4,300564.5
+2023-10-01,Data & Analytics,Singapore,663784.32,496220.77,167563.55
+2023-10-01,Digital Transformation,Australia,530806.59,407155.51,123651.08
+2023-10-01,Digital Transformation,India,1098748.62,220436.54,878312.08
+2023-10-01,Digital Transformation,Malaysia,528469.9,162862.2,365607.7
+2023-10-01,Digital Transformation,Philippines,671386.9,145049.15,526337.75
+2023-10-01,Digital Transformation,Singapore,737056.05,454869.04,282187.01
+2023-10-01,Technology Consulting,Australia,346058.24,292643.02,53415.22
+2023-10-01,Technology Consulting,India,1315461.34,283418.4,1032042.94
+2023-10-01,Technology Consulting,Malaysia,487887.06,152683.32,335203.74
+2023-10-01,Technology Consulting,Philippines,429956.79,106878.32,323078.47
+2023-10-01,Technology Consulting,Singapore,608634.77,403179.38,205455.39
+2023-11-01,Business Process Services,Australia,307924.14,483497.16,-175573.02
+2023-11-01,Business Process Services,India,506691.57,213438.55,293253.02
+2023-11-01,Business Process Services,Malaysia,218505.74,137414.98,81090.76
+2023-11-01,Business Process Services,Philippines,224675.44,110695.4,113980.04
+2023-11-01,Business Process Services,Singapore,370815.68,454869.04,-84053.36
+2023-11-01,Cloud Services,Australia,486536.54,407155.51,79381.03
+2023-11-01,Cloud Services,India,956605.04,213438.55,743166.49
+2023-11-01,Cloud Services,Malaysia,347270.9,122146.65,225124.25
+2023-11-01,Cloud Services,Philippines,422110.91,103061.24,319049.67
+2023-11-01,Cloud Services,Singapore,637543.87,444531.11,193012.76
+2023-11-01,Data & Analytics,Australia,393711.41,356261.07,37450.34
+2023-11-01,Data & Analytics,India,875432.74,213438.55,661994.19
+2023-11-01,Data & Analytics,Malaysia,536518.86,193398.87,343119.99
+2023-11-01,Data & Analytics,Philippines,419323.69,110695.4,308628.29
+2023-11-01,Data & Analytics,Singapore,688567.15,496220.77,192346.38
+2023-11-01,Digital Transformation,Australia,535670.77,407155.51,128515.26
+2023-11-01,Digital Transformation,India,1034095.05,220436.54,813658.51
+2023-11-01,Digital Transformation,Malaysia,553012.49,162862.2,390150.29
+2023-11-01,Digital Transformation,Philippines,609699.76,145049.15,464650.61
+2023-11-01,Digital Transformation,Singapore,749007.16,454869.04,294138.12
+2023-11-01,Technology Consulting,Australia,366385.48,292643.02,73742.46
+2023-11-01,Technology Consulting,India,1292101.54,283418.4,1008683.14
+2023-11-01,Technology Consulting,Malaysia,467984.34,152683.32,315301.02
+2023-11-01,Technology Consulting,Philippines,433983.01,106878.32,327104.69
+2023-11-01,Technology Consulting,Singapore,587248.62,403179.38,184069.24
+2023-12-01,Business Process Services,Australia,314212.93,483497.16,-169284.23
+2023-12-01,Business Process Services,India,482987.58,213438.55,269549.03
+2023-12-01,Business Process Services,Malaysia,218803.0,137414.98,81388.02
+2023-12-01,Business Process Services,Philippines,227510.56,110695.4,116815.16
+2023-12-01,Business Process Services,Singapore,369136.73,454869.04,-85732.31
+2023-12-01,Cloud Services,Australia,485426.43,407155.51,78270.92
+2023-12-01,Cloud Services,India,886522.39,213438.55,673083.84
+2023-12-01,Cloud Services,Malaysia,355085.13,122146.65,232938.48
+2023-12-01,Cloud Services,Philippines,416913.67,103061.24,313852.43
+2023-12-01,Cloud Services,Singapore,645217.99,444531.11,200686.88
+2023-12-01,Data & Analytics,Australia,398471.35,356261.07,42210.28
+2023-12-01,Data & Analytics,India,901463.42,213438.55,688024.87
+2023-12-01,Data & Analytics,Malaysia,565427.01,193398.87,372028.14
+2023-12-01,Data & Analytics,Philippines,428669.78,110695.4,317974.38
+2023-12-01,Data & Analytics,Singapore,656699.23,496220.77,160478.46
+2023-12-01,Digital Transformation,Australia,546263.15,407155.51,139107.64
+2023-12-01,Digital Transformation,India,1111381.35,220436.54,890944.81
+2023-12-01,Digital Transformation,Malaysia,519874.56,162862.2,357012.36
+2023-12-01,Digital Transformation,Philippines,630557.83,145049.15,485508.68
+2023-12-01,Digital Transformation,Singapore,709039.67,454869.04,254170.63
+2023-12-01,Technology Consulting,Australia,363268.63,292643.02,70625.61
+2023-12-01,Technology Consulting,India,1304792.42,283418.4,1021374.02
+2023-12-01,Technology Consulting,Malaysia,455340.72,152683.32,302657.4
+2023-12-01,Technology Consulting,Philippines,423457.87,106878.32,316579.55
+2023-12-01,Technology Consulting,Singapore,578855.32,403179.38,175675.94
+2024-01-01,Business Process Services,Australia,312021.68,502837.05,-190815.37
+2024-01-01,Business Process Services,India,505271.93,221976.09,283295.84
+2024-01-01,Business Process Services,Malaysia,228361.58,142911.58,85450.0
+2024-01-01,Business Process Services,Philippines,228380.3,115123.22,113257.08
+2024-01-01,Business Process Services,Singapore,365798.31,473063.8,-107265.49
+2024-01-01,Cloud Services,Australia,473288.1,423441.73,49846.37
+2024-01-01,Cloud Services,India,940373.78,221976.09,718397.69
+2024-01-01,Cloud Services,Malaysia,353779.47,127032.52,226746.95
+2024-01-01,Cloud Services,Philippines,393832.88,107183.69,286649.19
+2024-01-01,Cloud Services,Singapore,631049.55,462312.35,168737.2
+2024-01-01,Data & Analytics,Australia,387411.53,370511.51,16900.02
+2024-01-01,Data & Analytics,India,848618.75,221976.09,626642.66
+2024-01-01,Data & Analytics,Malaysia,519770.06,201134.82,318635.24
+2024-01-01,Data & Analytics,Philippines,420318.65,115123.22,305195.43
+2024-01-01,Data & Analytics,Singapore,710134.13,516069.61,194064.52
+2024-01-01,Digital Transformation,Australia,556643.93,423441.73,133202.2
+2024-01-01,Digital Transformation,India,1086052.33,229254.0,856798.33
+2024-01-01,Digital Transformation,Malaysia,535521.85,169376.69,366145.16
+2024-01-01,Digital Transformation,Philippines,662126.72,150851.12,511275.6
+2024-01-01,Digital Transformation,Singapore,776291.84,473063.8,303228.04
+2024-01-01,Technology Consulting,Australia,363998.78,304348.74,59650.04
+2024-01-01,Technology Consulting,India,1318603.29,294755.14,1023848.15
+2024-01-01,Technology Consulting,Malaysia,488802.21,158790.65,330011.56
+2024-01-01,Technology Consulting,Philippines,434954.3,111153.45,323800.85
+2024-01-01,Technology Consulting,Singapore,619735.84,419306.55,200429.29
+2024-02-01,Business Process Services,Australia,312265.67,502837.05,-190571.38
+2024-02-01,Business Process Services,India,485420.15,221976.09,263444.06
+2024-02-01,Business Process Services,Malaysia,210510.55,142911.58,67598.97
+2024-02-01,Business Process Services,Philippines,225162.44,115123.22,110039.22
+2024-02-01,Business Process Services,Singapore,342116.36,473063.8,-130947.44
+2024-02-01,Cloud Services,Australia,481674.94,423441.73,58233.21
+2024-02-01,Cloud Services,India,919147.67,221976.09,697171.58
+2024-02-01,Cloud Services,Malaysia,367852.96,127032.52,240820.44
+2024-02-01,Cloud Services,Philippines,401264.51,107183.69,294080.82
+2024-02-01,Cloud Services,Singapore,612477.4,462312.35,150165.05
+2024-02-01,Data & Analytics,Australia,400272.86,370511.51,29761.35
+2024-02-01,Data & Analytics,India,850004.6,221976.09,628028.51
+2024-02-01,Data & Analytics,Malaysia,558783.99,201134.82,357649.17
+2024-02-01,Data & Analytics,Philippines,412691.8,115123.22,297568.58
+2024-02-01,Data & Analytics,Singapore,720176.54,516069.61,204106.93
+2024-02-01,Digital Transformation,Australia,553988.51,423441.73,130546.78
+2024-02-01,Digital Transformation,India,1023640.82,229254.0,794386.82
+2024-02-01,Digital Transformation,Malaysia,563586.5,169376.69,394209.81
+2024-02-01,Digital Transformation,Philippines,638826.42,150851.12,487975.3
+2024-02-01,Digital Transformation,Singapore,721425.12,473063.8,248361.32
+2024-02-01,Technology Consulting,Australia,375808.61,304348.74,71459.87
+2024-02-01,Technology Consulting,India,1267214.8,294755.14,972459.66
+2024-02-01,Technology Consulting,Malaysia,458097.36,158790.65,299306.71
+2024-02-01,Technology Consulting,Philippines,423356.27,111153.45,312202.82
+2024-02-01,Technology Consulting,Singapore,631011.39,419306.55,211704.84
+2024-03-01,Business Process Services,Australia,318973.81,502837.05,-183863.24
+2024-03-01,Business Process Services,India,514514.14,221976.09,292538.05
+2024-03-01,Business Process Services,Malaysia,221800.72,142911.58,78889.14
+2024-03-01,Business Process Services,Philippines,236426.13,115123.22,121302.91
+2024-03-01,Business Process Services,Singapore,344236.32,473063.8,-128827.48
+2024-03-01,Cloud Services,Australia,457406.76,423441.73,33965.03
+2024-03-01,Cloud Services,India,901031.79,221976.09,679055.7
+2024-03-01,Cloud Services,Malaysia,361715.93,127032.52,234683.41
+2024-03-01,Cloud Services,Philippines,389694.4,107183.69,282510.71
+2024-03-01,Cloud Services,Singapore,672711.72,462312.35,210399.37
+2024-03-01,Data & Analytics,Australia,399774.31,370511.51,29262.8
+2024-03-01,Data & Analytics,India,877881.89,221976.09,655905.8
+2024-03-01,Data & Analytics,Malaysia,521462.26,201134.82,320327.44
+2024-03-01,Data & Analytics,Philippines,411400.96,115123.22,296277.74
+2024-03-01,Data & Analytics,Singapore,655774.04,516069.61,139704.43
+2024-03-01,Digital Transformation,Australia,520978.76,423441.73,97537.03
+2024-03-01,Digital Transformation,India,1049395.07,229254.0,820141.07
+2024-03-01,Digital Transformation,Malaysia,546944.45,169376.69,377567.76
+2024-03-01,Digital Transformation,Philippines,634697.14,150851.12,483846.02
+2024-03-01,Digital Transformation,Singapore,729066.09,473063.8,256002.29
+2024-03-01,Technology Consulting,Australia,348456.18,304348.74,44107.44
+2024-03-01,Technology Consulting,India,1218579.12,294755.14,923823.98
+2024-03-01,Technology Consulting,Malaysia,488593.41,158790.65,329802.76
+2024-03-01,Technology Consulting,Philippines,427207.3,111153.45,316053.85
+2024-03-01,Technology Consulting,Singapore,614752.71,419306.55,195446.16
+2024-04-01,Business Process Services,Australia,301808.47,502837.05,-201028.58
+2024-04-01,Business Process Services,India,476222.35,221976.09,254246.26
+2024-04-01,Business Process Services,Malaysia,225308.22,142911.58,82396.64
+2024-04-01,Business Process Services,Philippines,234332.48,115123.22,119209.26
+2024-04-01,Business Process Services,Singapore,368582.31,473063.8,-104481.49
+2024-04-01,Cloud Services,Australia,493779.09,423441.73,70337.36
+2024-04-01,Cloud Services,India,913455.54,221976.09,691479.45
+2024-04-01,Cloud Services,Malaysia,347870.24,127032.52,220837.72
+2024-04-01,Cloud Services,Philippines,397271.77,107183.69,290088.08
+2024-04-01,Cloud Services,Singapore,633665.79,462312.35,171353.44
+2024-04-01,Data & Analytics,Australia,399771.03,370511.51,29259.52
+2024-04-01,Data & Analytics,India,861441.5,221976.09,639465.41
+2024-04-01,Data & Analytics,Malaysia,522492.52,201134.82,321357.7
+2024-04-01,Data & Analytics,Philippines,399659.03,115123.22,284535.81
+2024-04-01,Data & Analytics,Singapore,692278.5,516069.61,176208.89
+2024-04-01,Digital Transformation,Australia,529740.25,423441.73,106298.52
+2024-04-01,Digital Transformation,India,1015003.19,229254.0,785749.19
+2024-04-01,Digital Transformation,Malaysia,525487.16,169376.69,356110.47
+2024-04-01,Digital Transformation,Philippines,665375.38,150851.12,514524.26
+2024-04-01,Digital Transformation,Singapore,736802.48,473063.8,263738.68
+2024-04-01,Technology Consulting,Australia,371262.05,304348.74,66913.31
+2024-04-01,Technology Consulting,India,1292458.1,294755.14,997702.96
+2024-04-01,Technology Consulting,Malaysia,480019.56,158790.65,321228.91
+2024-04-01,Technology Consulting,Philippines,445609.21,111153.45,334455.76
+2024-04-01,Technology Consulting,Singapore,613708.11,419306.55,194401.56
+2024-05-01,Business Process Services,Australia,298086.97,502837.05,-204750.08
+2024-05-01,Business Process Services,India,513255.81,221976.09,291279.72
+2024-05-01,Business Process Services,Malaysia,214716.14,142911.58,71804.56
+2024-05-01,Business Process Services,Philippines,224026.27,115123.22,108903.05
+2024-05-01,Business Process Services,Singapore,352093.42,473063.8,-120970.38
+2024-05-01,Cloud Services,Australia,485925.41,423441.73,62483.68
+2024-05-01,Cloud Services,India,875327.06,221976.09,653350.97
+2024-05-01,Cloud Services,Malaysia,368492.47,127032.52,241459.95
+2024-05-01,Cloud Services,Philippines,411175.36,107183.69,303991.67
+2024-05-01,Cloud Services,Singapore,623017.67,462312.35,160705.32
+2024-05-01,Data & Analytics,Australia,384080.19,370511.51,13568.68
+2024-05-01,Data & Analytics,India,915519.9,221976.09,693543.81
+2024-05-01,Data & Analytics,Malaysia,554673.69,201134.82,353538.87
+2024-05-01,Data & Analytics,Philippines,397780.62,115123.22,282657.4
+2024-05-01,Data & Analytics,Singapore,684749.67,516069.61,168680.06
+2024-05-01,Digital Transformation,Australia,541744.93,423441.73,118303.2
+2024-05-01,Digital Transformation,India,1024596.2,229254.0,795342.2
+2024-05-01,Digital Transformation,Malaysia,559610.09,169376.69,390233.4
+2024-05-01,Digital Transformation,Philippines,629515.73,150851.12,478664.61
+2024-05-01,Digital Transformation,Singapore,726166.04,473063.8,253102.24
+2024-05-01,Technology Consulting,Australia,361180.35,304348.74,56831.61
+2024-05-01,Technology Consulting,India,1222014.36,294755.14,927259.22
+2024-05-01,Technology Consulting,Malaysia,479601.71,158790.65,320811.06
+2024-05-01,Technology Consulting,Philippines,450817.81,111153.45,339664.36
+2024-05-01,Technology Consulting,Singapore,624689.5,419306.55,205382.95
+2024-06-01,Business Process Services,Australia,310020.2,502837.05,-192816.85
+2024-06-01,Business Process Services,India,510178.26,221976.09,288202.17
+2024-06-01,Business Process Services,Malaysia,223003.35,142911.58,80091.77
+2024-06-01,Business Process Services,Philippines,231207.2,115123.22,116083.98
+2024-06-01,Business Process Services,Singapore,339245.98,473063.8,-133817.82
+2024-06-01,Cloud Services,Australia,464032.08,423441.73,40590.35
+2024-06-01,Cloud Services,India,935903.45,221976.09,713927.36
+2024-06-01,Cloud Services,Malaysia,350524.29,127032.52,223491.77
+2024-06-01,Cloud Services,Philippines,419673.1,107183.69,312489.41
+2024-06-01,Cloud Services,Singapore,632171.79,462312.35,169859.44
+2024-06-01,Data & Analytics,Australia,418131.16,370511.51,47619.65
+2024-06-01,Data & Analytics,India,861276.36,221976.09,639300.27
+2024-06-01,Data & Analytics,Malaysia,532735.89,201134.82,331601.07
+2024-06-01,Data & Analytics,Philippines,412943.66,115123.22,297820.44
+2024-06-01,Data & Analytics,Singapore,714833.54,516069.61,198763.93
+2024-06-01,Digital Transformation,Australia,514993.86,423441.73,91552.13
+2024-06-01,Digital Transformation,India,1058688.51,229254.0,829434.51
+2024-06-01,Digital Transformation,Malaysia,546941.86,169376.69,377565.17
+2024-06-01,Digital Transformation,Philippines,636281.48,150851.12,485430.36
+2024-06-01,Digital Transformation,Singapore,753293.83,473063.8,280230.03
+2024-06-01,Technology Consulting,Australia,363711.81,304348.74,59363.07
+2024-06-01,Technology Consulting,India,1251853.55,294755.14,957098.41
+2024-06-01,Technology Consulting,Malaysia,447395.88,158790.65,288605.23
+2024-06-01,Technology Consulting,Philippines,443186.39,111153.45,332032.94
+2024-06-01,Technology Consulting,Singapore,580694.9,419306.55,161388.35
+2024-07-01,Business Process Services,Australia,293234.61,502837.05,-209602.44
+2024-07-01,Business Process Services,India,485351.26,221976.09,263375.17
+2024-07-01,Business Process Services,Malaysia,220465.43,142911.58,77553.85
+2024-07-01,Business Process Services,Philippines,237398.22,115123.22,122275.0
+2024-07-01,Business Process Services,Singapore,374574.35,473063.8,-98489.45
+2024-07-01,Cloud Services,Australia,499576.36,423441.73,76134.63
+2024-07-01,Cloud Services,India,888683.69,221976.09,666707.6
+2024-07-01,Cloud Services,Malaysia,347932.26,127032.52,220899.74
+2024-07-01,Cloud Services,Philippines,403827.57,107183.69,296643.88
+2024-07-01,Cloud Services,Singapore,668351.76,462312.35,206039.41
+2024-07-01,Data & Analytics,Australia,406451.2,370511.51,35939.69
+2024-07-01,Data & Analytics,India,833256.18,221976.09,611280.09
+2024-07-01,Data & Analytics,Malaysia,548947.23,201134.82,347812.41
+2024-07-01,Data & Analytics,Philippines,420054.97,115123.22,304931.75
+2024-07-01,Data & Analytics,Singapore,697256.08,516069.61,181186.47
+2024-07-01,Digital Transformation,Australia,516402.87,423441.73,92961.14
+2024-07-01,Digital Transformation,India,1094543.42,229254.0,865289.42
+2024-07-01,Digital Transformation,Malaysia,523403.78,169376.69,354027.09
+2024-07-01,Digital Transformation,Philippines,610826.88,150851.12,459975.76
+2024-07-01,Digital Transformation,Singapore,738355.91,473063.8,265292.11
+2024-07-01,Technology Consulting,Australia,348305.73,304348.74,43956.99
+2024-07-01,Technology Consulting,India,1213167.93,294755.14,918412.79
+2024-07-01,Technology Consulting,Malaysia,483116.48,158790.65,324325.83
+2024-07-01,Technology Consulting,Philippines,449907.82,111153.45,338754.37
+2024-07-01,Technology Consulting,Singapore,578766.55,419306.55,159460.0
+2024-08-01,Business Process Services,Australia,294208.04,502837.05,-208629.01
+2024-08-01,Business Process Services,India,472843.27,221976.09,250867.18
+2024-08-01,Business Process Services,Malaysia,216589.2,142911.58,73677.62
+2024-08-01,Business Process Services,Philippines,242335.41,115123.22,127212.19
+2024-08-01,Business Process Services,Singapore,348898.73,473063.8,-124165.07
+2024-08-01,Cloud Services,Australia,475296.72,423441.73,51854.99
+2024-08-01,Cloud Services,India,931896.01,221976.09,709919.92
+2024-08-01,Cloud Services,Malaysia,358123.85,127032.52,231091.33
+2024-08-01,Cloud Services,Philippines,424304.4,107183.69,317120.71
+2024-08-01,Cloud Services,Singapore,619583.17,462312.35,157270.82
+2024-08-01,Data & Analytics,Australia,391263.27,370511.51,20751.76
+2024-08-01,Data & Analytics,India,846013.13,221976.09,624037.04
+2024-08-01,Data & Analytics,Malaysia,522405.25,201134.82,321270.43
+2024-08-01,Data & Analytics,Philippines,403139.91,115123.22,288016.69
+2024-08-01,Data & Analytics,Singapore,676996.58,516069.61,160926.97
+2024-08-01,Digital Transformation,Australia,546809.48,423441.73,123367.75
+2024-08-01,Digital Transformation,India,1090378.35,229254.0,861124.35
+2024-08-01,Digital Transformation,Malaysia,521424.05,169376.69,352047.36
+2024-08-01,Digital Transformation,Philippines,649156.04,150851.12,498304.92
+2024-08-01,Digital Transformation,Singapore,763877.88,473063.8,290814.08
+2024-08-01,Technology Consulting,Australia,361368.72,304348.74,57019.98
+2024-08-01,Technology Consulting,India,1266897.02,294755.14,972141.88
+2024-08-01,Technology Consulting,Malaysia,451878.27,158790.65,293087.62
+2024-08-01,Technology Consulting,Philippines,428843.85,111153.45,317690.4
+2024-08-01,Technology Consulting,Singapore,579233.46,419306.55,159926.91
+2024-09-01,Business Process Services,Australia,309638.05,502837.05,-193199.0
+2024-09-01,Business Process Services,India,499552.72,221976.09,277576.63
+2024-09-01,Business Process Services,Malaysia,229445.23,142911.58,86533.65
+2024-09-01,Business Process Services,Philippines,226404.88,115123.22,111281.66
+2024-09-01,Business Process Services,Singapore,359758.35,473063.8,-113305.45
+2024-09-01,Cloud Services,Australia,486136.65,423441.73,62694.92
+2024-09-01,Cloud Services,India,872338.08,221976.09,650361.99
+2024-09-01,Cloud Services,Malaysia,369908.65,127032.52,242876.13
+2024-09-01,Cloud Services,Philippines,407313.82,107183.69,300130.13
+2024-09-01,Cloud Services,Singapore,615854.9,462312.35,153542.55
+2024-09-01,Data & Analytics,Australia,407461.04,370511.51,36949.53
+2024-09-01,Data & Analytics,India,874166.03,221976.09,652189.94
+2024-09-01,Data & Analytics,Malaysia,554501.18,201134.82,353366.36
+2024-09-01,Data & Analytics,Philippines,422164.14,115123.22,307040.92
+2024-09-01,Data & Analytics,Singapore,700868.9,516069.61,184799.29
+2024-09-01,Digital Transformation,Australia,554708.46,423441.73,131266.73
+2024-09-01,Digital Transformation,India,1011092.79,229254.0,781838.79
+2024-09-01,Digital Transformation,Malaysia,531402.19,169376.69,362025.5
+2024-09-01,Digital Transformation,Philippines,622690.46,150851.12,471839.34
+2024-09-01,Digital Transformation,Singapore,762311.08,473063.8,289247.28
+2024-09-01,Technology Consulting,Australia,368550.09,304348.74,64201.35
+2024-09-01,Technology Consulting,India,1224360.36,294755.14,929605.22
+2024-09-01,Technology Consulting,Malaysia,477318.54,158790.65,318527.89
+2024-09-01,Technology Consulting,Philippines,423203.15,111153.45,312049.7
+2024-09-01,Technology Consulting,Singapore,578913.96,419306.55,159607.41
+2024-10-01,Business Process Services,Australia,305787.41,502837.05,-197049.64
+2024-10-01,Business Process Services,India,493775.36,221976.09,271799.27
+2024-10-01,Business Process Services,Malaysia,222325.25,142911.58,79413.67
+2024-10-01,Business Process Services,Philippines,230846.53,115123.22,115723.31
+2024-10-01,Business Process Services,Singapore,350729.38,473063.8,-122334.42
+2024-10-01,Cloud Services,Australia,500312.87,423441.73,76871.14
+2024-10-01,Cloud Services,India,878206.02,221976.09,656229.93
+2024-10-01,Cloud Services,Malaysia,368383.51,127032.52,241350.99
+2024-10-01,Cloud Services,Philippines,423165.57,107183.69,315981.88
+2024-10-01,Cloud Services,Singapore,617764.8,462312.35,155452.45
+2024-10-01,Data & Analytics,Australia,418351.09,370511.51,47839.58
+2024-10-01,Data & Analytics,India,843181.47,221976.09,621205.38
+2024-10-01,Data & Analytics,Malaysia,554967.52,201134.82,353832.7
+2024-10-01,Data & Analytics,Philippines,427462.14,115123.22,312338.92
+2024-10-01,Data & Analytics,Singapore,687655.68,516069.61,171586.07
+2024-10-01,Digital Transformation,Australia,565346.71,423441.73,141904.98
+2024-10-01,Digital Transformation,India,1106317.58,229254.0,877063.58
+2024-10-01,Digital Transformation,Malaysia,516935.12,169376.69,347558.43
+2024-10-01,Digital Transformation,Philippines,650301.03,150851.12,499449.91
+2024-10-01,Digital Transformation,Singapore,730846.06,473063.8,257782.26
+2024-10-01,Technology Consulting,Australia,346393.43,304348.74,42044.69
+2024-10-01,Technology Consulting,India,1300942.19,294755.14,1006187.05
+2024-10-01,Technology Consulting,Malaysia,454652.58,158790.65,295861.93
+2024-10-01,Technology Consulting,Philippines,418630.22,111153.45,307476.77
+2024-10-01,Technology Consulting,Singapore,631547.67,419306.55,212241.12
+2024-11-01,Business Process Services,Australia,310941.24,502837.05,-191895.81
+2024-11-01,Business Process Services,India,478002.47,221976.09,256026.38
+2024-11-01,Business Process Services,Malaysia,226053.48,142911.58,83141.9
+2024-11-01,Business Process Services,Philippines,228767.39,115123.22,113644.17
+2024-11-01,Business Process Services,Singapore,349658.05,473063.8,-123405.75
+2024-11-01,Cloud Services,Australia,490907.68,423441.73,67465.95
+2024-11-01,Cloud Services,India,921795.21,221976.09,699819.12
+2024-11-01,Cloud Services,Malaysia,366374.33,127032.52,239341.81
+2024-11-01,Cloud Services,Philippines,421000.47,107183.69,313816.78
+2024-11-01,Cloud Services,Singapore,655158.24,462312.35,192845.89
+2024-11-01,Data & Analytics,Australia,391569.73,370511.51,21058.22
+2024-11-01,Data & Analytics,India,880361.64,221976.09,658385.55
+2024-11-01,Data & Analytics,Malaysia,568951.95,201134.82,367817.13
+2024-11-01,Data & Analytics,Philippines,425840.1,115123.22,310716.88
+2024-11-01,Data & Analytics,Singapore,702575.2,516069.61,186505.59
+2024-11-01,Digital Transformation,Australia,532600.5,423441.73,109158.77
+2024-11-01,Digital Transformation,India,1024773.39,229254.0,795519.39
+2024-11-01,Digital Transformation,Malaysia,512350.82,169376.69,342974.13
+2024-11-01,Digital Transformation,Philippines,628230.7,150851.12,477379.58
+2024-11-01,Digital Transformation,Singapore,750461.49,473063.8,277397.69
+2024-11-01,Technology Consulting,Australia,347666.48,304348.74,43317.74
+2024-11-01,Technology Consulting,India,1291173.04,294755.14,996417.9
+2024-11-01,Technology Consulting,Malaysia,452837.23,158790.65,294046.58
+2024-11-01,Technology Consulting,Philippines,427635.4,111153.45,316481.95
+2024-11-01,Technology Consulting,Singapore,617627.54,419306.55,198320.99
+2024-12-01,Business Process Services,Australia,304646.82,502837.05,-198190.23
+2024-12-01,Business Process Services,India,508004.75,221976.09,286028.66
+2024-12-01,Business Process Services,Malaysia,213284.52,142911.58,70372.94
+2024-12-01,Business Process Services,Philippines,228528.7,115123.22,113405.48
+2024-12-01,Business Process Services,Singapore,371677.35,473063.8,-101386.45
+2024-12-01,Cloud Services,Australia,494990.92,423441.73,71549.19
+2024-12-01,Cloud Services,India,943896.63,221976.09,721920.54
+2024-12-01,Cloud Services,Malaysia,376266.03,127032.52,249233.51
+2024-12-01,Cloud Services,Philippines,397533.15,107183.69,290349.46
+2024-12-01,Cloud Services,Singapore,613035.15,462312.35,150722.8
+2024-12-01,Data & Analytics,Australia,413894.8,370511.51,43383.29
+2024-12-01,Data & Analytics,India,919146.85,221976.09,697170.76
+2024-12-01,Data & Analytics,Malaysia,552025.96,201134.82,350891.14
+2024-12-01,Data & Analytics,Philippines,417972.07,115123.22,302848.85
+2024-12-01,Data & Analytics,Singapore,717355.0,516069.61,201285.39
+2024-12-01,Digital Transformation,Australia,527828.87,423441.73,104387.14
+2024-12-01,Digital Transformation,India,1105449.2,229254.0,876195.2
+2024-12-01,Digital Transformation,Malaysia,547786.36,169376.69,378409.67
+2024-12-01,Digital Transformation,Philippines,629154.52,150851.12,478303.4
+2024-12-01,Digital Transformation,Singapore,766756.66,473063.8,293692.86
+2024-12-01,Technology Consulting,Australia,361504.56,304348.74,57155.82
+2024-12-01,Technology Consulting,India,1257003.76,294755.14,962248.62
+2024-12-01,Technology Consulting,Malaysia,487612.78,158790.65,328822.13
+2024-12-01,Technology Consulting,Philippines,434336.91,111153.45,323183.46
+2024-12-01,Technology Consulting,Singapore,601297.6,419306.55,181991.05
+2025-01-01,Business Process Services,Australia,317334.69,522950.53,-205615.84
+2025-01-01,Business Process Services,India,481116.88,230855.14,250261.74
+2025-01-01,Business Process Services,Malaysia,210863.66,148628.05,62235.61
+2025-01-01,Business Process Services,Philippines,246555.28,119728.15,126827.13
+2025-01-01,Business Process Services,Singapore,359161.56,491986.36,-132824.8
+2025-01-01,Cloud Services,Australia,488090.96,440379.4,47711.56
+2025-01-01,Cloud Services,India,927266.23,230855.14,696411.09
+2025-01-01,Cloud Services,Malaysia,375646.51,132113.82,243532.69
+2025-01-01,Cloud Services,Philippines,394533.15,111471.03,283062.12
+2025-01-01,Cloud Services,Singapore,672340.07,480804.85,191535.22
+2025-01-01,Data & Analytics,Australia,414299.69,385331.97,28967.72
+2025-01-01,Data & Analytics,India,847528.24,230855.14,616673.1
+2025-01-01,Data & Analytics,Malaysia,555885.13,209180.21,346704.92
+2025-01-01,Data & Analytics,Philippines,434023.8,119728.15,314295.65
+2025-01-01,Data & Analytics,Singapore,722004.81,536712.39,185292.42
+2025-01-01,Digital Transformation,Australia,525618.73,440379.4,85239.33
+2025-01-01,Digital Transformation,India,1037047.89,238424.16,798623.73
+2025-01-01,Digital Transformation,Malaysia,521316.28,176151.76,345164.52
+2025-01-01,Digital Transformation,Philippines,614274.62,156885.16,457389.46
+2025-01-01,Digital Transformation,Singapore,706112.57,491986.36,214126.21
+2025-01-01,Technology Consulting,Australia,375505.39,316522.69,58982.7
+2025-01-01,Technology Consulting,India,1269027.67,306545.35,962482.32
+2025-01-01,Technology Consulting,Malaysia,444820.95,165142.27,279678.68
+2025-01-01,Technology Consulting,Philippines,440190.2,115599.59,324590.61
+2025-01-01,Technology Consulting,Singapore,619552.07,436078.82,183473.25
+2025-02-01,Business Process Services,Australia,306999.93,522950.53,-215950.6
+2025-02-01,Business Process Services,India,503694.51,230855.14,272839.37
+2025-02-01,Business Process Services,Malaysia,213980.98,148628.05,65352.93
+2025-02-01,Business Process Services,Philippines,228449.15,119728.15,108721.0
+2025-02-01,Business Process Services,Singapore,359837.2,491986.36,-132149.16
+2025-02-01,Cloud Services,Australia,480945.42,440379.4,40566.02
+2025-02-01,Cloud Services,India,926293.98,230855.14,695438.84
+2025-02-01,Cloud Services,Malaysia,372563.38,132113.82,240449.56
+2025-02-01,Cloud Services,Philippines,391730.78,111471.03,280259.75
+2025-02-01,Cloud Services,Singapore,674811.22,480804.85,194006.37
+2025-02-01,Data & Analytics,Australia,416466.12,385331.97,31134.15
+2025-02-01,Data & Analytics,India,864877.7,230855.14,634022.56
+2025-02-01,Data & Analytics,Malaysia,529604.14,209180.21,320423.93
+2025-02-01,Data & Analytics,Philippines,403356.71,119728.15,283628.56
+2025-02-01,Data & Analytics,Singapore,713681.69,536712.39,176969.3
+2025-02-01,Digital Transformation,Australia,525181.81,440379.4,84802.41
+2025-02-01,Digital Transformation,India,1047366.23,238424.16,808942.07
+2025-02-01,Digital Transformation,Malaysia,518099.64,176151.76,341947.88
+2025-02-01,Digital Transformation,Philippines,632513.96,156885.16,475628.8
+2025-02-01,Digital Transformation,Singapore,755259.41,491986.36,263273.05
+2025-02-01,Technology Consulting,Australia,359625.81,316522.69,43103.12
+2025-02-01,Technology Consulting,India,1313999.13,306545.35,1007453.78
+2025-02-01,Technology Consulting,Malaysia,447273.53,165142.27,282131.26
+2025-02-01,Technology Consulting,Philippines,422000.9,115599.59,306401.31
+2025-02-01,Technology Consulting,Singapore,601297.45,436078.82,165218.63
+2025-03-01,Business Process Services,Australia,302636.05,522950.53,-220314.48
+2025-03-01,Business Process Services,India,513628.2,230855.14,282773.06
+2025-03-01,Business Process Services,Malaysia,228568.03,148628.05,79939.98
+2025-03-01,Business Process Services,Philippines,237699.95,119728.15,117971.8
+2025-03-01,Business Process Services,Singapore,353782.37,491986.36,-138203.99
+2025-03-01,Cloud Services,Australia,474773.52,440379.4,34394.12
+2025-03-01,Cloud Services,India,872105.18,230855.14,641250.04
+2025-03-01,Cloud Services,Malaysia,370051.37,132113.82,237937.55
+2025-03-01,Cloud Services,Philippines,412123.44,111471.03,300652.41
+2025-03-01,Cloud Services,Singapore,675014.63,480804.85,194209.78
+2025-03-01,Data & Analytics,Australia,391592.07,385331.97,6260.1
+2025-03-01,Data & Analytics,India,880558.01,230855.14,649702.87
+2025-03-01,Data & Analytics,Malaysia,539745.29,209180.21,330565.08
+2025-03-01,Data & Analytics,Philippines,423446.91,119728.15,303718.76
+2025-03-01,Data & Analytics,Singapore,670188.61,536712.39,133476.22
+2025-03-01,Digital Transformation,Australia,525882.86,440379.4,85503.46
+2025-03-01,Digital Transformation,India,1039287.92,238424.16,800863.76
+2025-03-01,Digital Transformation,Malaysia,563089.49,176151.76,386937.73
+2025-03-01,Digital Transformation,Philippines,666329.27,156885.16,509444.11
+2025-03-01,Digital Transformation,Singapore,749449.82,491986.36,257463.46
+2025-03-01,Technology Consulting,Australia,350301.73,316522.69,33779.04
+2025-03-01,Technology Consulting,India,1238918.25,306545.35,932372.9
+2025-03-01,Technology Consulting,Malaysia,459623.21,165142.27,294480.94
+2025-03-01,Technology Consulting,Philippines,417640.72,115599.59,302041.13
+2025-03-01,Technology Consulting,Singapore,586966.64,436078.82,150887.82
+2025-04-01,Business Process Services,Australia,307788.0,522950.53,-215162.53
+2025-04-01,Business Process Services,India,505662.38,230855.14,274807.24
+2025-04-01,Business Process Services,Malaysia,228273.04,148628.05,79644.99
+2025-04-01,Business Process Services,Philippines,231088.61,119728.15,111360.46
+2025-04-01,Business Process Services,Singapore,358150.04,491986.36,-133836.32
+2025-04-01,Cloud Services,Australia,490683.51,440379.4,50304.11
+2025-04-01,Cloud Services,India,950477.78,230855.14,719622.64
+2025-04-01,Cloud Services,Malaysia,347279.21,132113.82,215165.39
+2025-04-01,Cloud Services,Philippines,412688.83,111471.03,301217.8
+2025-04-01,Cloud Services,Singapore,652860.69,480804.85,172055.84
+2025-04-01,Data & Analytics,Australia,396869.1,385331.97,11537.13
+2025-04-01,Data & Analytics,India,841784.96,230855.14,610929.82
+2025-04-01,Data & Analytics,Malaysia,539825.91,209180.21,330645.7
+2025-04-01,Data & Analytics,Philippines,423425.96,119728.15,303697.81
+2025-04-01,Data & Analytics,Singapore,719702.7,536712.39,182990.31
+2025-04-01,Digital Transformation,Australia,526487.19,440379.4,86107.79
+2025-04-01,Digital Transformation,India,1036626.2,238424.16,798202.04
+2025-04-01,Digital Transformation,Malaysia,563427.03,176151.76,387275.27
+2025-04-01,Digital Transformation,Philippines,615128.65,156885.16,458243.49
+2025-04-01,Digital Transformation,Singapore,716075.15,491986.36,224088.79
+2025-04-01,Technology Consulting,Australia,368599.92,316522.69,52077.23
+2025-04-01,Technology Consulting,India,1226021.83,306545.35,919476.48
+2025-04-01,Technology Consulting,Malaysia,482018.6,165142.27,316876.33
+2025-04-01,Technology Consulting,Philippines,436864.17,115599.59,321264.58
+2025-04-01,Technology Consulting,Singapore,588831.76,436078.82,152752.94
+2025-05-01,Business Process Services,Australia,306602.52,522950.53,-216348.01
+2025-05-01,Business Process Services,India,503902.02,230855.14,273046.88
+2025-05-01,Business Process Services,Malaysia,222763.5,148628.05,74135.45
+2025-05-01,Business Process Services,Philippines,237145.42,119728.15,117417.27
+2025-05-01,Business Process Services,Singapore,351938.83,491986.36,-140047.53
+2025-05-01,Cloud Services,Australia,472908.98,440379.4,32529.58
+2025-05-01,Cloud Services,India,930646.43,230855.14,699791.29
+2025-05-01,Cloud Services,Malaysia,359562.44,132113.82,227448.62
+2025-05-01,Cloud Services,Philippines,416133.9,111471.03,304662.87
+2025-05-01,Cloud Services,Singapore,665757.21,480804.85,184952.36
+2025-05-01,Data & Analytics,Australia,408919.14,385331.97,23587.17
+2025-05-01,Data & Analytics,India,915021.56,230855.14,684166.42
+2025-05-01,Data & Analytics,Malaysia,536297.88,209180.21,327117.67
+2025-05-01,Data & Analytics,Philippines,421836.87,119728.15,302108.72
+2025-05-01,Data & Analytics,Singapore,722551.91,536712.39,185839.52
+2025-05-01,Digital Transformation,Australia,551032.02,440379.4,110652.62
+2025-05-01,Digital Transformation,India,1063497.99,238424.16,825073.83
+2025-05-01,Digital Transformation,Malaysia,522231.07,176151.76,346079.31
+2025-05-01,Digital Transformation,Philippines,667208.27,156885.16,510323.11
+2025-05-01,Digital Transformation,Singapore,749710.37,491986.36,257724.01
+2025-05-01,Technology Consulting,Australia,350916.5,316522.69,34393.81
+2025-05-01,Technology Consulting,India,1211472.85,306545.35,904927.5
+2025-05-01,Technology Consulting,Malaysia,444871.11,165142.27,279728.84
+2025-05-01,Technology Consulting,Philippines,458559.05,115599.59,342959.46
+2025-05-01,Technology Consulting,Singapore,611266.27,436078.82,175187.45
+2025-06-01,Business Process Services,Australia,311564.8,522950.53,-211385.73
+2025-06-01,Business Process Services,India,512158.14,230855.14,281303.0
+2025-06-01,Business Process Services,Malaysia,221194.08,148628.05,72566.03
+2025-06-01,Business Process Services,Philippines,233748.43,119728.15,114020.28
+2025-06-01,Business Process Services,Singapore,346026.8,491986.36,-145959.56
+2025-06-01,Cloud Services,Australia,461133.36,440379.4,20753.96
+2025-06-01,Cloud Services,India,879270.82,230855.14,648415.68
+2025-06-01,Cloud Services,Malaysia,343422.45,132113.82,211308.63
+2025-06-01,Cloud Services,Philippines,415742.1,111471.03,304271.07
+2025-06-01,Cloud Services,Singapore,675511.46,480804.85,194706.61
+2025-06-01,Data & Analytics,Australia,409793.96,385331.97,24461.99
+2025-06-01,Data & Analytics,India,851695.94,230855.14,620840.8
+2025-06-01,Data & Analytics,Malaysia,528637.13,209180.21,319456.92
+2025-06-01,Data & Analytics,Philippines,424986.35,119728.15,305258.2
+2025-06-01,Data & Analytics,Singapore,687583.05,536712.39,150870.66
+2025-06-01,Digital Transformation,Australia,538896.94,440379.4,98517.54
+2025-06-01,Digital Transformation,India,1011426.48,238424.16,773002.32
+2025-06-01,Digital Transformation,Malaysia,513596.7,176151.76,337444.94
+2025-06-01,Digital Transformation,Philippines,633627.44,156885.16,476742.28
+2025-06-01,Digital Transformation,Singapore,733786.95,491986.36,241800.59
+2025-06-01,Technology Consulting,Australia,341706.86,316522.69,25184.17
+2025-06-01,Technology Consulting,India,1292484.91,306545.35,985939.56
+2025-06-01,Technology Consulting,Malaysia,450265.79,165142.27,285123.52
+2025-06-01,Technology Consulting,Philippines,435207.03,115599.59,319607.44
+2025-06-01,Technology Consulting,Singapore,600293.49,436078.82,164214.67
+2025-07-01,Business Process Services,Australia,297032.12,522950.53,-225918.41
+2025-07-01,Business Process Services,India,507792.24,230855.14,276937.1
+2025-07-01,Business Process Services,Malaysia,222653.35,148628.05,74025.3
+2025-07-01,Business Process Services,Philippines,239825.88,119728.15,120097.73
+2025-07-01,Business Process Services,Singapore,363277.5,491986.36,-128708.86
+2025-07-01,Cloud Services,Australia,502160.41,440379.4,61781.01
+2025-07-01,Cloud Services,India,928731.3,230855.14,697876.16
+2025-07-01,Cloud Services,Malaysia,377022.35,132113.82,244908.53
+2025-07-01,Cloud Services,Philippines,413964.94,111471.03,302493.91
+2025-07-01,Cloud Services,Singapore,670895.95,480804.85,190091.1
+2025-07-01,Data & Analytics,Australia,384644.76,385331.97,-687.21
+2025-07-01,Data & Analytics,India,897944.57,230855.14,667089.43
+2025-07-01,Data & Analytics,Malaysia,569841.82,209180.21,360661.61
+2025-07-01,Data & Analytics,Philippines,418011.08,119728.15,298282.93
+2025-07-01,Data & Analytics,Singapore,672824.21,536712.39,136111.82
+2025-07-01,Digital Transformation,Australia,514252.79,440379.4,73873.39
+2025-07-01,Digital Transformation,India,1056747.48,238424.16,818323.32
+2025-07-01,Digital Transformation,Malaysia,541034.51,176151.76,364882.75
+2025-07-01,Digital Transformation,Philippines,616226.49,156885.16,459341.33
+2025-07-01,Digital Transformation,Singapore,743885.24,491986.36,251898.88
+2025-07-01,Technology Consulting,Australia,361264.11,316522.69,44741.42
+2025-07-01,Technology Consulting,India,1259601.47,306545.35,953056.12
+2025-07-01,Technology Consulting,Malaysia,460297.5,165142.27,295155.23
+2025-07-01,Technology Consulting,Philippines,431782.43,115599.59,316182.84
+2025-07-01,Technology Consulting,Singapore,605080.34,436078.82,169001.52
+2025-08-01,Business Process Services,Australia,316311.17,522950.53,-206639.36
+2025-08-01,Business Process Services,India,514037.36,230855.14,283182.22
+2025-08-01,Business Process Services,Malaysia,209977.69,148628.05,61349.64
+2025-08-01,Business Process Services,Philippines,243710.03,119728.15,123981.88
+2025-08-01,Business Process Services,Singapore,364638.26,491986.36,-127348.1
+2025-08-01,Cloud Services,Australia,487181.89,440379.4,46802.49
+2025-08-01,Cloud Services,India,878590.29,230855.14,647735.15
+2025-08-01,Cloud Services,Malaysia,344210.47,132113.82,212096.65
+2025-08-01,Cloud Services,Philippines,395186.57,111471.03,283715.54
+2025-08-01,Cloud Services,Singapore,661671.0,480804.85,180866.15
+2025-08-01,Data & Analytics,Australia,413446.47,385331.97,28114.5
+2025-08-01,Data & Analytics,India,837715.53,230855.14,606860.39
+2025-08-01,Data & Analytics,Malaysia,545716.61,209180.21,336536.4
+2025-08-01,Data & Analytics,Philippines,414990.97,119728.15,295262.82
+2025-08-01,Data & Analytics,Singapore,702680.8,536712.39,165968.41
+2025-08-01,Digital Transformation,Australia,525322.91,440379.4,84943.51
+2025-08-01,Digital Transformation,India,1107133.08,238424.16,868708.92
+2025-08-01,Digital Transformation,Malaysia,560608.88,176151.76,384457.12
+2025-08-01,Digital Transformation,Philippines,609808.83,156885.16,452923.67
+2025-08-01,Digital Transformation,Singapore,765352.85,491986.36,273366.49
+2025-08-01,Technology Consulting,Australia,349077.89,316522.69,32555.2
+2025-08-01,Technology Consulting,India,1267357.52,306545.35,960812.17
+2025-08-01,Technology Consulting,Malaysia,453709.27,165142.27,288567.0
+2025-08-01,Technology Consulting,Philippines,418405.67,115599.59,302806.08
+2025-08-01,Technology Consulting,Singapore,601806.71,436078.82,165727.89
+2025-09-01,Business Process Services,Australia,315839.59,522950.53,-207110.94
+2025-09-01,Business Process Services,India,505732.71,230855.14,274877.57
+2025-09-01,Business Process Services,Malaysia,227510.88,148628.05,78882.83
+2025-09-01,Business Process Services,Philippines,230829.84,119728.15,111101.69
+2025-09-01,Business Process Services,Singapore,346138.86,491986.36,-145847.5
+2025-09-01,Cloud Services,Australia,455360.73,440379.4,14981.33
+2025-09-01,Cloud Services,India,943736.48,230855.14,712881.34
+2025-09-01,Cloud Services,Malaysia,377262.22,132113.82,245148.4
+2025-09-01,Cloud Services,Philippines,393432.26,111471.03,281961.23
+2025-09-01,Cloud Services,Singapore,662215.97,480804.85,181411.12
+2025-09-01,Data & Analytics,Australia,382880.41,385331.97,-2451.56
+2025-09-01,Data & Analytics,India,872975.84,230855.14,642120.7
+2025-09-01,Data & Analytics,Malaysia,520722.72,209180.21,311542.51
+2025-09-01,Data & Analytics,Philippines,417173.97,119728.15,297445.82
+2025-09-01,Data & Analytics,Singapore,655907.92,536712.39,119195.53
+2025-09-01,Digital Transformation,Australia,565154.64,440379.4,124775.24
+2025-09-01,Digital Transformation,India,1071864.2,238424.16,833440.04
+2025-09-01,Digital Transformation,Malaysia,519230.67,176151.76,343078.91
+2025-09-01,Digital Transformation,Philippines,638608.21,156885.16,481723.05
+2025-09-01,Digital Transformation,Singapore,715455.54,491986.36,223469.18
+2025-09-01,Technology Consulting,Australia,358485.75,316522.69,41963.06
+2025-09-01,Technology Consulting,India,1268538.39,306545.35,961993.04
+2025-09-01,Technology Consulting,Malaysia,485770.93,165142.27,320628.66
+2025-09-01,Technology Consulting,Philippines,445281.59,115599.59,329682.0
+2025-09-01,Technology Consulting,Singapore,585201.69,436078.82,149122.87
+2025-10-01,Business Process Services,Australia,313478.11,522950.53,-209472.42
+2025-10-01,Business Process Services,India,493730.0,230855.14,262874.86
+2025-10-01,Business Process Services,Malaysia,214326.31,148628.05,65698.26
+2025-10-01,Business Process Services,Philippines,244171.53,119728.15,124443.38
+2025-10-01,Business Process Services,Singapore,352571.68,491986.36,-139414.68
+2025-10-01,Cloud Services,Australia,469642.53,440379.4,29263.13
+2025-10-01,Cloud Services,India,958157.46,230855.14,727302.32
+2025-10-01,Cloud Services,Malaysia,360035.37,132113.82,227921.55
+2025-10-01,Cloud Services,Philippines,417524.54,111471.03,306053.51
+2025-10-01,Cloud Services,Singapore,663338.06,480804.85,182533.21
+2025-10-01,Data & Analytics,Australia,419016.52,385331.97,33684.55
+2025-10-01,Data & Analytics,India,878796.47,230855.14,647941.33
+2025-10-01,Data & Analytics,Malaysia,557287.54,209180.21,348107.33
+2025-10-01,Data & Analytics,Philippines,436098.73,119728.15,316370.58
+2025-10-01,Data & Analytics,Singapore,688408.71,536712.39,151696.32
+2025-10-01,Digital Transformation,Australia,514422.54,440379.4,74043.14
+2025-10-01,Digital Transformation,India,1112779.44,238424.16,874355.28
+2025-10-01,Digital Transformation,Malaysia,555229.87,176151.76,379078.11
+2025-10-01,Digital Transformation,Philippines,635362.84,156885.16,478477.68
+2025-10-01,Digital Transformation,Singapore,761717.05,491986.36,269730.69
+2025-10-01,Technology Consulting,Australia,357525.53,316522.69,41002.84
+2025-10-01,Technology Consulting,India,1222047.35,306545.35,915502.0
+2025-10-01,Technology Consulting,Malaysia,458168.6,165142.27,293026.33
+2025-10-01,Technology Consulting,Philippines,426529.13,115599.59,310929.54
+2025-10-01,Technology Consulting,Singapore,623387.3,436078.82,187308.48
+2025-11-01,Business Process Services,Australia,309619.02,522950.53,-213331.51
+2025-11-01,Business Process Services,India,517619.74,230855.14,286764.6
+2025-11-01,Business Process Services,Malaysia,209186.43,148628.05,60558.38
+2025-11-01,Business Process Services,Philippines,227626.4,119728.15,107898.25
+2025-11-01,Business Process Services,Singapore,341837.48,491986.36,-150148.88
+2025-11-01,Cloud Services,Australia,479400.28,440379.4,39020.88
+2025-11-01,Cloud Services,India,936370.18,230855.14,705515.04
+2025-11-01,Cloud Services,Malaysia,376287.09,132113.82,244173.27
+2025-11-01,Cloud Services,Philippines,400849.83,111471.03,289378.8
+2025-11-01,Cloud Services,Singapore,637380.56,480804.85,156575.71
+2025-11-01,Data & Analytics,Australia,391422.44,385331.97,6090.47
+2025-11-01,Data & Analytics,India,896739.25,230855.14,665884.11
+2025-11-01,Data & Analytics,Malaysia,531709.18,209180.21,322528.97
+2025-11-01,Data & Analytics,Philippines,403304.87,119728.15,283576.72
+2025-11-01,Data & Analytics,Singapore,672903.03,536712.39,136190.64
+2025-11-01,Digital Transformation,Australia,536229.49,440379.4,95850.09
+2025-11-01,Digital Transformation,India,1067292.14,238424.16,828867.98
+2025-11-01,Digital Transformation,Malaysia,555094.76,176151.76,378943.0
+2025-11-01,Digital Transformation,Philippines,663449.08,156885.16,506563.92
+2025-11-01,Digital Transformation,Singapore,706986.96,491986.36,215000.6
+2025-11-01,Technology Consulting,Australia,357884.76,316522.69,41362.07
+2025-11-01,Technology Consulting,India,1205503.95,306545.35,898958.6
+2025-11-01,Technology Consulting,Malaysia,462773.58,165142.27,297631.31
+2025-11-01,Technology Consulting,Philippines,419109.36,115599.59,303509.77
+2025-11-01,Technology Consulting,Singapore,596906.98,436078.82,160828.16
+2025-12-01,Business Process Services,Australia,304887.81,522950.53,-218062.72
+2025-12-01,Business Process Services,India,487177.11,230855.14,256321.97
+2025-12-01,Business Process Services,Malaysia,219744.46,148628.05,71116.41
+2025-12-01,Business Process Services,Philippines,238326.14,119728.15,118597.99
+2025-12-01,Business Process Services,Singapore,341363.79,491986.36,-150622.57
+2025-12-01,Cloud Services,Australia,502575.75,440379.4,62196.35
+2025-12-01,Cloud Services,India,868569.71,230855.14,637714.57
+2025-12-01,Cloud Services,Malaysia,372727.32,132113.82,240613.5
+2025-12-01,Cloud Services,Philippines,391173.22,111471.03,279702.19
+2025-12-01,Cloud Services,Singapore,657425.14,480804.85,176620.29
+2025-12-01,Data & Analytics,Australia,382659.17,385331.97,-2672.8
+2025-12-01,Data & Analytics,India,888863.84,230855.14,658008.7
+2025-12-01,Data & Analytics,Malaysia,552454.47,209180.21,343274.26
+2025-12-01,Data & Analytics,Philippines,423824.55,119728.15,304096.4
+2025-12-01,Data & Analytics,Singapore,716459.59,536712.39,179747.2
+2025-12-01,Digital Transformation,Australia,563127.06,440379.4,122747.66
+2025-12-01,Digital Transformation,India,1086161.66,238424.16,847737.5
+2025-12-01,Digital Transformation,Malaysia,519202.35,176151.76,343050.59
+2025-12-01,Digital Transformation,Philippines,656424.56,156885.16,499539.4
+2025-12-01,Digital Transformation,Singapore,740775.16,491986.36,248788.8
+2025-12-01,Technology Consulting,Australia,358044.54,316522.69,41521.85
+2025-12-01,Technology Consulting,India,1320970.51,306545.35,1014425.16
+2025-12-01,Technology Consulting,Malaysia,473299.87,165142.27,308157.6
+2025-12-01,Technology Consulting,Philippines,443596.05,115599.59,327996.46
+2025-12-01,Technology Consulting,Singapore,586093.88,436078.82,150015.06

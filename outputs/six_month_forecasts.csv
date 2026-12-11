@@ -1,0 +1,19 @@
+month,metric,forecast,model
+2026-01-01,Revenue,4466411.04,Naive
+2026-02-01,Revenue,4466411.04,Naive
+2026-03-01,Revenue,4466411.04,Naive
+2026-04-01,Revenue,4466411.04,Naive
+2026-05-01,Revenue,4466411.04,Naive
+2026-06-01,Revenue,4466411.04,Naive
+2026-01-01,Workforce Demand,51078.7955390844,Holt-Winters
+2026-02-01,Workforce Demand,60088.092393456354,Holt-Winters
+2026-03-01,Workforce Demand,56884.15414968903,Holt-Winters
+2026-04-01,Workforce Demand,46701.943315525394,Holt-Winters
+2026-05-01,Workforce Demand,37545.1426807869,Holt-Winters
+2026-06-01,Workforce Demand,27562.597084955178,Holt-Winters
+2026-01-01,Operating Profit,-3010811.96,Naive
+2026-02-01,Operating Profit,-3010811.96,Naive
+2026-03-01,Operating Profit,-3010811.96,Naive
+2026-04-01,Operating Profit,-3010811.96,Naive
+2026-05-01,Operating Profit,-3010811.96,Naive
+2026-06-01,Operating Profit,-3010811.96,Naive
